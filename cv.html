@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mahmoud Sammour — Interactive CV</title>
+    <title>Mahmoud Sammour — Interactive 1-Page CV</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -11,10 +11,9 @@
         :root {
             --primary: #004d99;
             --primary-dark: #003366;
-            --secondary: #00a8cc;
-            --accent: #2563eb;
+            --secondary: #0088a8;
             --text-dark: #0f172a;
-            --text-muted: #475569;
+            --text-muted: #334155;
             --text-light: #64748b;
             --bg-page: #e2e8f0;
             --bg-card: #ffffff;
@@ -31,12 +30,17 @@
             padding: 0;
         }
 
+        @page {
+            size: A4 portrait;
+            margin: 0;
+        }
+
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-page);
             color: var(--text-dark);
-            line-height: 1.5;
-            padding: 2rem 1rem;
+            line-height: 1.35;
+            padding: 1.5rem 1rem;
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -47,10 +51,10 @@
         .controls-wrapper {
             width: 100%;
             max-width: 210mm;
-            margin-bottom: 1.5rem;
+            margin-bottom: 1rem;
             display: flex;
             flex-direction: column;
-            gap: 1rem;
+            gap: 0.75rem;
         }
 
         .controls-top {
@@ -58,89 +62,88 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 0.75rem;
+            gap: 0.5rem;
         }
 
         .btn {
             display: inline-flex;
             align-items: center;
-            gap: 0.5rem;
-            padding: 0.65rem 1.25rem;
+            gap: 0.4rem;
+            padding: 0.55rem 1.1rem;
             background: linear-gradient(135deg, var(--primary), var(--secondary));
             color: white;
             border: none;
-            border-radius: 8px;
+            border-radius: 6px;
             cursor: pointer;
             font-weight: 600;
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             text-decoration: none;
             transition: all 0.2s ease;
-            box-shadow: 0 2px 8px rgba(0, 77, 153, 0.2);
+            box-shadow: 0 2px 6px rgba(0, 77, 153, 0.15);
         }
 
         .btn:hover {
             transform: translateY(-1px);
-            box-shadow: 0 4px 12px rgba(0, 77, 153, 0.3);
+            box-shadow: 0 4px 10px rgba(0, 77, 153, 0.25);
             opacity: 0.95;
         }
 
         .btn-outline {
             background: transparent;
             color: var(--primary);
-            border: 2px solid var(--primary);
+            border: 1.5px solid var(--primary);
             box-shadow: none;
         }
 
         .btn-outline:hover {
             background: rgba(0, 77, 153, 0.08);
-            transform: translateY(-1px);
         }
 
         /* CV View Switcher Tabs */
         .tab-switcher {
             display: flex;
             background: #ffffff;
-            padding: 6px;
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+            padding: 4px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
             border: 1px solid var(--border-color);
-            gap: 6px;
+            gap: 4px;
             flex-wrap: wrap;
         }
 
         .tab-btn {
             flex: 1;
-            min-width: 180px;
-            padding: 0.75rem 1rem;
+            min-width: 160px;
+            padding: 0.55rem 0.8rem;
             border: none;
             background: transparent;
             color: var(--text-muted);
             font-family: 'Outfit', sans-serif;
             font-weight: 600;
-            font-size: 0.95rem;
-            border-radius: 8px;
+            font-size: 0.88rem;
+            border-radius: 6px;
             cursor: pointer;
-            transition: all 0.25s ease;
+            transition: all 0.2s ease;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 0.5rem;
+            gap: 0.4rem;
         }
 
         .tab-btn:hover {
             color: var(--primary);
-            background: rgba(0, 77, 153, 0.05);
+            background: rgba(0, 77, 153, 0.04);
         }
 
         .tab-btn.active {
             background: var(--primary);
             color: #ffffff;
-            box-shadow: 0 3px 10px rgba(0, 77, 153, 0.25);
+            box-shadow: 0 2px 8px rgba(0, 77, 153, 0.25);
         }
 
         .tab-badge {
-            font-size: 0.75rem;
-            padding: 2px 7px;
+            font-size: 0.7rem;
+            padding: 1px 6px;
             border-radius: 999px;
             background: rgba(255, 255, 255, 0.25);
             font-weight: 700;
@@ -151,15 +154,16 @@
             color: var(--text-muted);
         }
 
-        /* CV Sheet Layout (A4 format) */
+        /* Exact 1-Page A4 Sheet Layout */
         .cv-container {
             width: 210mm;
-            min-height: 297mm;
+            height: 297mm;
+            max-height: 297mm;
             background: var(--bg-card);
-            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
             border-radius: 4px;
             display: grid;
-            grid-template-columns: 72mm 1fr;
+            grid-template-columns: 66mm 1fr;
             overflow: hidden;
             position: relative;
             margin-bottom: 2rem;
@@ -168,41 +172,44 @@
         /* Left Sidebar */
         .sidebar {
             background-color: var(--sidebar-bg);
-            padding: 35px 22px;
+            padding: 22px 16px;
             border-right: 1px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
         }
 
         .profile-pic {
-            width: 130px;
-            height: 130px;
+            width: 95px;
+            height: 95px;
             border-radius: 50%;
             object-fit: cover;
-            border: 4px solid #ffffff;
-            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
-            margin: 0 auto 18px auto;
+            border: 3px solid #ffffff;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            margin: 0 auto 12px auto;
             display: block;
         }
 
         .contact-info {
-            margin-bottom: 25px;
-            font-size: 0.82rem;
+            margin-bottom: 12px;
+            font-size: 0.76rem;
             color: var(--text-muted);
+            line-height: 1.3;
         }
 
         .contact-info strong {
             color: var(--text-dark);
             display: block;
-            margin-top: 10px;
-            font-size: 0.8rem;
+            margin-top: 5px;
+            font-size: 0.72rem;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
         }
 
-        .contact-info p, .contact-info a {
-            margin-top: 2px;
+        .contact-info a {
             color: var(--text-muted);
             text-decoration: none;
-            word-break: break-word;
+            word-break: break-all;
         }
 
         .contact-info a:hover {
@@ -212,46 +219,48 @@
 
         .section-title-side {
             font-family: 'Outfit', sans-serif;
-            font-size: 1rem;
+            font-size: 0.85rem;
             color: var(--primary);
             text-transform: uppercase;
-            letter-spacing: 0.8px;
-            margin-top: 20px;
-            margin-bottom: 12px;
-            border-bottom: 2px solid var(--secondary);
-            padding-bottom: 4px;
+            letter-spacing: 0.6px;
+            margin-top: 10px;
+            margin-bottom: 6px;
+            border-bottom: 1.5px solid var(--secondary);
+            padding-bottom: 2px;
         }
 
         .skills-list {
             list-style: none;
-            font-size: 0.85rem;
-            margin-bottom: 20px;
+            font-size: 0.75rem;
+            margin-bottom: 8px;
+            line-height: 1.3;
         }
 
         .skills-list li {
-            margin-bottom: 5px;
+            margin-bottom: 3px;
             color: var(--text-dark);
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 4px;
         }
 
         .skills-list li::before {
             content: "•";
             color: var(--secondary);
             font-weight: bold;
-            font-size: 1.1rem;
+            font-size: 0.9rem;
         }
 
         .sidebar-card {
-            font-size: 0.82rem;
-            margin-bottom: 14px;
-            line-height: 1.4;
+            font-size: 0.74rem;
+            margin-bottom: 6px;
+            line-height: 1.25;
         }
 
         .sidebar-card strong {
             color: var(--text-dark);
             display: block;
+            font-size: 0.75rem;
         }
 
         .sidebar-card .inst {
@@ -261,188 +270,194 @@
 
         .sidebar-card .subtext {
             color: var(--text-light);
-            font-size: 0.78rem;
-            margin-top: 2px;
+            font-size: 0.70rem;
+            margin-top: 1px;
         }
 
         /* Right Main Content */
         .main-content {
-            padding: 35px 32px;
+            padding: 22px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            overflow: hidden;
         }
 
         .header {
-            margin-bottom: 20px;
+            margin-bottom: 8px;
         }
 
         .header h1 {
             font-family: 'Outfit', sans-serif;
-            font-size: 2.3rem;
+            font-size: 1.7rem;
             font-weight: 800;
             color: var(--primary);
-            line-height: 1.1;
-            letter-spacing: -0.5px;
-            margin-bottom: 4px;
+            line-height: 1.05;
+            letter-spacing: -0.4px;
+            margin-bottom: 2px;
         }
 
         .header h2 {
             font-family: 'Outfit', sans-serif;
-            font-size: 1.15rem;
+            font-size: 0.92rem;
             color: var(--secondary);
             font-weight: 600;
-            margin-bottom: 12px;
+            margin-bottom: 6px;
         }
 
         .mode-pill {
             display: inline-flex;
             align-items: center;
-            gap: 5px;
-            padding: 3px 10px;
+            gap: 4px;
+            padding: 1px 8px;
             background: var(--tag-bg);
             color: var(--tag-text);
-            font-size: 0.78rem;
+            font-size: 0.68rem;
             font-weight: 700;
             border-radius: 999px;
             text-transform: uppercase;
-            letter-spacing: 0.5px;
-            margin-bottom: 10px;
+            letter-spacing: 0.4px;
+            margin-bottom: 6px;
         }
 
         .summary {
-            font-size: 0.9rem;
+            font-size: 0.78rem;
             color: var(--text-muted);
-            line-height: 1.55;
-            margin-bottom: 24px;
+            line-height: 1.35;
+            margin-bottom: 10px;
             text-align: justify;
         }
 
         .section-title-main {
             font-family: 'Outfit', sans-serif;
-            font-size: 1.15rem;
+            font-size: 0.90rem;
             font-weight: 700;
             color: var(--primary);
-            border-bottom: 2px solid var(--border-color);
-            padding-bottom: 4px;
-            margin-top: 22px;
-            margin-bottom: 16px;
+            border-bottom: 1.5px solid var(--border-color);
+            padding-bottom: 2px;
+            margin-top: 8px;
+            margin-bottom: 8px;
             text-transform: uppercase;
-            letter-spacing: 0.6px;
+            letter-spacing: 0.5px;
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
 
         .section-title-main span.tagline {
-            font-size: 0.72rem;
+            font-size: 0.68rem;
             font-weight: 500;
             color: var(--text-light);
             text-transform: none;
             letter-spacing: normal;
         }
 
-        /* Experience Item Styles */
+        /* Detailed Experience Item */
         .experience-item {
-            margin-bottom: 18px;
-            page-break-inside: avoid;
+            margin-bottom: 7px;
         }
 
         .exp-header {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 3px;
+            margin-bottom: 1px;
         }
 
         .exp-title {
-            font-size: 1rem;
+            font-size: 0.84rem;
             font-weight: 700;
             color: var(--text-dark);
         }
 
         .exp-date {
-            font-size: 0.82rem;
+            font-size: 0.74rem;
             color: var(--primary);
             font-weight: 700;
             white-space: nowrap;
         }
 
         .exp-company {
-            font-size: 0.85rem;
+            font-size: 0.75rem;
             font-weight: 600;
             color: var(--secondary);
-            margin-bottom: 6px;
+            margin-bottom: 2px;
         }
 
         .exp-bullets {
-            font-size: 0.85rem;
+            font-size: 0.75rem;
             color: var(--text-muted);
-            padding-left: 18px;
-            line-height: 1.45;
+            padding-left: 14px;
+            line-height: 1.3;
         }
 
         .exp-bullets li {
-            margin-bottom: 4px;
+            margin-bottom: 2px;
         }
 
         .exp-bullets strong {
             color: var(--text-dark);
         }
 
-        /* 1-Line Compact Role Style (Gapless Continuity) */
-        .exp-compact {
+        /* Strict 1-Line Compact Role (Gapless Zero-Gap Continuity) */
+        .exp-compact-line {
             background-color: var(--compact-bg);
-            border-left: 3px solid var(--secondary);
-            padding: 7px 12px;
-            border-radius: 4px;
-            margin-bottom: 12px;
-            font-size: 0.83rem;
-            line-height: 1.4;
+            border-left: 2.5px solid var(--secondary);
+            padding: 3px 8px;
+            border-radius: 3px;
+            margin-bottom: 4px;
+            font-size: 0.73rem;
+            line-height: 1.25;
             display: flex;
             justify-content: space-between;
-            align-items: baseline;
-            gap: 12px;
-            page-break-inside: avoid;
+            align-items: center;
+            gap: 6px;
         }
 
-        .exp-compact-body {
+        .exp-compact-line-text {
             flex: 1;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
         }
 
-        .exp-compact-title {
-            font-weight: 700;
+        .exp-compact-line-text strong {
             color: var(--text-dark);
-        }
-
-        .exp-compact-company {
             font-weight: 600;
+        }
+
+        .exp-compact-line-text .company {
             color: var(--primary);
+            font-weight: 600;
         }
 
-        .exp-compact-desc {
+        .exp-compact-line-text .desc {
             color: var(--text-muted);
-            margin-top: 1px;
         }
 
-        .exp-compact-date {
-            font-size: 0.78rem;
+        .exp-compact-line-date {
+            font-size: 0.69rem;
             font-weight: 700;
             color: var(--primary);
             white-space: nowrap;
         }
 
-        /* Publication & Award lists */
+        /* Publication snippet */
         .publication-item {
-            font-size: 0.83rem;
+            font-size: 0.72rem;
             color: var(--text-muted);
-            margin-bottom: 6px;
-            padding-left: 14px;
+            margin-bottom: 3px;
+            padding-left: 10px;
             position: relative;
+            line-height: 1.25;
         }
 
         .publication-item::before {
-            content: "📄";
+            content: "•";
             position: absolute;
             left: 0;
-            font-size: 0.75rem;
+            color: var(--secondary);
+            font-weight: bold;
         }
 
         /* Dynamic View Container Display Rules */
@@ -454,12 +469,14 @@
             display: block;
         }
 
-        /* Print Specific Styles */
+        /* Strict 1-Page Print Styles */
         @media print {
             body {
                 background-color: white !important;
                 padding: 0 !important;
                 margin: 0 !important;
+                height: 297mm !important;
+                overflow: hidden !important;
             }
 
             .controls-wrapper {
@@ -468,10 +485,14 @@
 
             .cv-container {
                 box-shadow: none !important;
-                width: 100% !important;
-                min-height: auto !important;
-                margin-bottom: 0 !important;
+                width: 210mm !important;
+                height: 297mm !important;
+                max-height: 297mm !important;
+                margin: 0 !important;
                 border-radius: 0 !important;
+                overflow: hidden !important;
+                page-break-after: avoid !important;
+                page-break-inside: avoid !important;
             }
 
             .cv-view {
@@ -488,7 +509,7 @@
                 print-color-adjust: exact;
             }
 
-            .exp-compact {
+            .exp-compact-line {
                 background-color: #f1f5f9 !important;
                 -webkit-print-color-adjust: exact;
                 print-color-adjust: exact;
@@ -501,15 +522,21 @@
             }
         }
 
-        @media (max-width: 900px) {
+        @media (max-width: 800px) {
             .cv-container {
                 width: 100%;
+                height: auto;
+                max-height: none;
                 grid-template-columns: 1fr;
             }
 
             .sidebar {
                 border-right: none;
                 border-bottom: 1px solid var(--border-color);
+            }
+
+            .exp-compact-line-text {
+                white-space: normal;
             }
         }
     </style>
@@ -521,25 +548,25 @@
         <div class="controls-top">
             <a href="index.html" class="btn btn-outline">← Back to Portfolio</a>
             <button class="btn" onclick="window.print()">
-                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M2.5 8a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"/><path d="M5 1a2 2 0 0 0-2 2v2H2a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1v1a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-1h1a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1V3a2 2 0 0 0-2-2H5zM4 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2H4V3zm1 5a2 2 0 0 0-2 2v1H2a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v-1a2 2 0 0 0-2-2H5zm7 2v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1z"/></svg>
-                Save as PDF / Print
+                <svg width="15" height="15" fill="currentColor" viewBox="0 0 16 16"><path d="M2.5 8a.5.5 0 1 0 0-1 .5.5 0 0 0 0 1z"/><path d="M5 1a2 2 0 0 0-2 2v2H2a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1v1a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-1h1a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-1V3a2 2 0 0 0-2-2H5zM4 3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2H4V3zm1 5a2 2 0 0 0-2 2v1H2a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-1v-1a2 2 0 0 0-2-2H5zm7 2v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1z"/></svg>
+                Save 1-Page PDF / Print
             </button>
         </div>
 
         <div class="tab-switcher">
             <button class="tab-btn active" id="tab-technical" onclick="switchView('technical')">
-                💻 Technical AI CV <span class="tab-badge">Engineering & Agents</span>
+                💻 Technical AI CV <span class="tab-badge">1 Page · No Gaps</span>
             </button>
             <button class="tab-btn" id="tab-academic" onclick="switchView('academic')">
-                🎓 Educational CV <span class="tab-badge">Academic & Mentorship</span>
+                🎓 Educational CV <span class="tab-badge">1 Page · Academic</span>
             </button>
             <button class="tab-btn" id="tab-full" onclick="switchView('full')">
-                📄 Full Career CV <span class="tab-badge">Complete 16+ Yrs</span>
+                📄 Full Career CV <span class="tab-badge">16+ Yrs Overview</span>
             </button>
         </div>
     </div>
 
-    <!-- CV Container (A4 Printable Canvas) -->
+    <!-- CV Container (Exact 1-Page A4 Sheet: 210mm x 297mm) -->
     <div class="cv-container">
         
         <!-- ================= LEFT SIDEBAR ================= -->
@@ -548,20 +575,16 @@
             
             <div class="contact-info">
                 <strong>Email</strong>
-                <p><a href="mailto:mahmoud.samour@gmail.com">mahmoud.samour@gmail.com</a></p>
-                <strong>Phone</strong>
-                <p>+201233382955</p>
-                <strong>Location</strong>
-                <p>Egypt, Cairo (Remote-ready)</p>
-                <strong>LinkedIn</strong>
-                <p><a href="https://www.linkedin.com/in/mahmoud-s-95359797/" target="_blank">linkedin.com/in/mahmoud-s-95359797</a></p>
-                <strong>GitHub</strong>
-                <p><a href="https://github.com/MahmoudSamour" target="_blank">github.com/MahmoudSamour</a></p>
+                <div><a href="mailto:mahmoud.samour@gmail.com">mahmoud.samour@gmail.com</a></div>
+                <strong>Phone & Location</strong>
+                <div>+201233382955 · Cairo (Remote)</div>
+                <strong>Links</strong>
+                <div><a href="https://linkedin.com/in/mahmoud-s-95359797/" target="_blank">LinkedIn</a> · <a href="https://github.com/MahmoudSamour" target="_blank">GitHub</a></div>
             </div>
 
             <!-- Dynamic Sidebar: Technical View -->
             <div id="sidebar-technical" class="cv-view active">
-                <h3 class="section-title-side">Agentic & LLM</h3>
+                <h3 class="section-title-side">Agentic & LLMs</h3>
                 <ul class="skills-list">
                     <li>LangChain, LangGraph, CrewAI</li>
                     <li>RAG Architecture & Vector DBs</li>
@@ -584,7 +607,7 @@
                 <div class="sidebar-card">
                     <strong>PhD in Artificial Intelligence</strong>
                     <div class="inst">UTeM (Expected 2026)</div>
-                    <div class="subtext">GA-RF Model (99.84% accuracy, 53% faster training)</div>
+                    <div class="subtext">GA-RF Model (99.84% accuracy, 53% faster)</div>
                 </div>
                 <div class="sidebar-card">
                     <strong>Masters in AI</strong>
@@ -596,7 +619,7 @@
             <div id="sidebar-academic" class="cv-view">
                 <h3 class="section-title-side">Academic Leadership</h3>
                 <ul class="skills-list">
-                    <li>AI Engineering Curriculum Design</li>
+                    <li>AI Curriculum & Degree Design</li>
                     <li>University Program Directorship</li>
                     <li>Undergraduate Capstone Mentorship</li>
                     <li>Faculty Upskilling & EdTech</li>
@@ -608,22 +631,20 @@
                 <div class="sidebar-card">
                     <strong>PhD in Artificial Intelligence</strong>
                     <div class="inst">UTeM (Expected 2026)</div>
-                    <div class="subtext">Dissertation: Enhanced Feature Engineering & Hybrid GA-RF for DNS Security (99.84% accuracy)</div>
+                    <div class="subtext">Enhanced Feature Engineering & GA-RF for DNS Security (99.84% acc.)</div>
                 </div>
                 <div class="sidebar-card">
                     <strong>Masters in AI</strong>
                     <div class="inst">UKM (Malaysia)</div>
-                    <div class="subtext">Advanced System Architectures & NLP</div>
                 </div>
 
                 <h3 class="section-title-side">Honors & Awards</h3>
                 <div class="sidebar-card">
                     <strong>Malaysian Int'l Scholarship</strong>
-                    <div class="subtext">Ministry of Higher Education, Malaysia</div>
+                    <div class="subtext">Ministry of Higher Education</div>
                 </div>
                 <div class="sidebar-card">
                     <strong>UTeM ZAMALAH Fellowship</strong>
-                    <div class="subtext">Doctoral Research Fellowship</div>
                 </div>
             </div>
 
@@ -632,32 +653,26 @@
                 <h3 class="section-title-side">Core Competencies</h3>
                 <ul class="skills-list">
                     <li>LLM Orchestration & Agentic Systems</li>
-                    <li>RAG Pipelines & Vector Databases</li>
-                    <li>PyTorch, TensorFlow, CUDA, MLOps</li>
-                    <li>Distributed Training (40x A100 GPUs)</li>
-                    <li>Academic & Curriculum Leadership</li>
-                    <li>Cross-Functional Team Management</li>
+                    <li>RAG Pipelines & Vector DBs</li>
+                    <li>PyTorch, CUDA, Distributed Training</li>
+                    <li>40x A100 GPU AI Center Mgmt</li>
+                    <li>Curriculum & Program Leadership</li>
+                    <li>11-Engineer Agile Team Lead</li>
                 </ul>
 
                 <h3 class="section-title-side">Education</h3>
                 <div class="sidebar-card">
-                    <strong>PhD in Artificial Intelligence</strong>
-                    <div class="inst">UTeM (Expected 2026)</div>
-                    <div class="subtext">GA-RF Network Security Model (99.84% acc.)</div>
+                    <strong>PhD in AI</strong> — UTeM (2026)
+                    <div class="subtext">GA-RF Model (99.84% accuracy)</div>
                 </div>
                 <div class="sidebar-card">
-                    <strong>Masters in AI</strong>
-                    <div class="inst">UKM (Malaysia)</div>
+                    <strong>Masters in AI</strong> — UKM
                 </div>
 
-                <h3 class="section-title-side">Key Highlights</h3>
+                <h3 class="section-title-side">Impact Highlights</h3>
                 <div class="sidebar-card">
                     <strong>16+ Years Experience</strong>
-                    <div class="subtext">Bridging C-suite vision with AI engineering</div>
-                </div>
-                <div class="sidebar-card">
-                    <strong>300+ Engineers Mentored</strong>
-                    <div class="subtext">SPARK Project / Google Palestine Launchpad</div>
+                    <div class="subtext">300+ Engineers Mentored</div>
                 </div>
             </div>
 
@@ -666,21 +681,21 @@
         <!-- ================= RIGHT MAIN CONTENT ================= -->
         <div class="main-content">
             
-            <!-- ================= VIEW 1: TECHNICAL AI CV ================= -->
+            <!-- ================= VIEW 1: TECHNICAL AI CV (1 PAGE FIT) ================= -->
             <div id="view-technical" class="cv-view active">
                 <div class="header">
-                    <div class="mode-pill">💻 Technical Track — Zero Gap Chronology</div>
+                    <div class="mode-pill">💻 Technical Track · 1-Page Zero-Gap Chronology</div>
                     <h1>Mahmoud Sammour</h1>
                     <h2>Senior AI/ML Engineer — Agentic Systems & ML Architect</h2>
                 </div>
 
                 <p class="summary">
-                    Strategic AI Architect with over 16 years of engineering experience and deep expertise in production-grade agentic systems, LLM orchestration, and scalable MLOps. Proven track record directing 40+ DGX A100 GPU compute centers, authoring resilient RAG pipelines, and leading cross-functional AI engineering teams. Combines deep academic rigor (PhD in AI, 99.84% accuracy GA-RF model) with battle-tested enterprise delivery.
+                    Strategic AI Architect with 16+ years of engineering experience and deep specialization in production-grade agentic systems, LLM orchestration, and scalable MLOps. Managed 40+ DGX A100 GPU clusters, architected enterprise RAG pipelines, and led cross-functional AI teams. Holds a PhD in AI (99.84% accuracy GA-RF model).
                 </p>
 
                 <h3 class="section-title-main">
                     Work Experience
-                    <span class="tagline">2009 — Present (Continuous Timeline)</span>
+                    <span class="tagline">2009 — Present (100% Continuous Timeline)</span>
                 </h3>
 
                 <!-- 2025 - Present: Sand Tech (Primary) -->
@@ -691,9 +706,8 @@
                     </div>
                     <div class="exp-company">Sand Technologies | US (Remote)</div>
                     <ul class="exp-bullets">
-                        <li><strong>Scalable AI Frameworks:</strong> Engineered flexible AI frameworks allowing production digital twin deployments to rapidly adapt to diverse enterprise utility and energy clients.</li>
-                        <li><strong>POC & Production Delivery:</strong> Spearheaded machine learning POCs, translating high-level enterprise requirements into production-ready predictive architectures and resilient data pipelines.</li>
-                        <li><strong>Enterprise Integration:</strong> Collaborated tightly with engineering teams to ensure seamless integration of predictive models into existing CDE and enterprise cloud environments.</li>
+                        <li><strong>Scalable AI Frameworks:</strong> Engineered flexible ML frameworks allowing production digital twin deployments to rapidly adapt to enterprise utility & energy clients.</li>
+                        <li><strong>POC to Production:</strong> Translated high-level enterprise requirements into production-ready predictive architectures and resilient data pipelines.</li>
                     </ul>
                 </div>
 
@@ -705,43 +719,33 @@
                     </div>
                     <div class="exp-company">Confidential | KSA (Remote)</div>
                     <ul class="exp-bullets">
-                        <li><strong>LLM Orchestration & RAG:</strong> Built and refined complex Large Language Model pipelines and advanced Retrieval-Augmented Generation (RAG) systems for government clients.</li>
-                        <li><strong>Tool Calling & High Performance:</strong> Conducted deep research and deployment benchmarking using LangChain and CUDA to integrate underlying data sources efficiently.</li>
-                        <li><strong>Architecture Ownership:</strong> Authored end-to-end design documents, defining orchestration patterns, state management, and memory systems for interactive holographic chatbots.</li>
+                        <li><strong>LLM Orchestration & RAG:</strong> Built and refined complex Large Language Model pipelines and RAG systems for government clients; pioneered holographic chatbots.</li>
+                        <li><strong>High Performance & Tool Calling:</strong> Benchmarked LangChain and CUDA to integrate heterogeneous data sources efficiently with robust state & memory designs.</li>
                     </ul>
                 </div>
 
-                <!-- 2023 - 2025: Udacity AI Lead (1-Line Secondary Role) -->
-                <div class="exp-compact">
-                    <div class="exp-compact-body">
-                        <span class="exp-compact-title">Session Lead & AI Mentor</span> — 
-                        <span class="exp-compact-company">Udacity (Google Palestine Launchpad)</span>
-                        <div class="exp-compact-desc">Mentored 300+ students in deep learning & model optimization under Google SPARK, achieving a 90% Nano Degree completion rate.</div>
+                <!-- 2023 - 2025: Udacity AI Mentor (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Session Lead (AI Mentor)</strong> · <span class="company">Udacity / Google Launchpad</span>: <span class="desc">Mentored 300+ students in deep learning & model optimization (90% graduation rate).</span>
                     </div>
-                    <span class="exp-compact-date">2023 – 2025</span>
+                    <span class="exp-compact-line-date">2023 – 2025</span>
                 </div>
 
-                <!-- 2022 - 2024: UCAS AI Program Head (1-Line Secondary Role) -->
-                <div class="exp-compact">
-                    <div class="exp-compact-body">
-                        <span class="exp-compact-title">Head of AI Engineering Bachelor Program</span> — 
-                        <span class="exp-compact-company">UCAS</span>
-                        <div class="exp-compact-desc">Founded and directed the region's first AI Engineering Bachelor's degree, architecting the 4-year technical curriculum and lab coursework.</div>
+                <!-- 2022 - 2024: UCAS Program Head (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Head of AI Engineering Bachelor Program</strong> · <span class="company">UCAS</span>: <span class="desc">Founded the region's 1st AI Engineering degree, designing the complete 4-year curriculum.</span>
                     </div>
-                    <span class="exp-compact-date">2022 – 2024</span>
+                    <span class="exp-compact-line-date">2022 – 2024</span>
                 </div>
 
-                <!-- 2022 - 2023: Act Hub (Primary) -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Partner — AI Lead</span>
-                        <span class="exp-date">2022 – 2023</span>
+                <!-- 2022 - 2023: Act Hub (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Partner — AI Lead</strong> · <span class="company">Act Hub</span>: <span class="desc">Spearheaded enterprise predictive ML models and led intensive applied AI training for 30+ engineers.</span>
                     </div>
-                    <div class="exp-company">Act Hub | Palestine</div>
-                    <ul class="exp-bullets">
-                        <li><strong>Enterprise ML Operations:</strong> Spearheaded enterprise AI initiatives, developing predictive machine learning models to solve complex real-world client challenges.</li>
-                        <li><strong>Technical Upskilling:</strong> Designed and conducted intensive applied AI training programs for 30+ aspiring data scientists and software engineers.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2022 – 2023</span>
                 </div>
 
                 <!-- 2021 - 2022: AVRIOC (Primary) -->
@@ -752,8 +756,8 @@
                     </div>
                     <div class="exp-company">AVRIOC | Abu Dhabi, UAE</div>
                     <ul class="exp-bullets">
-                        <li><strong>Engineering Leadership:</strong> Directed a cross-functional team of 11 AI and Full-Stack engineers; technically mentored junior engineers and owned CI/CD deployment pipelines (Docker, GitLab, Kubernetes).</li>
-                        <li><strong>GPU Cluster Management:</strong> Orchestrated large-scale AI training by managing a 40+ NVIDIA DGX A100 GPU AI Center, enforcing rigorous evaluation and guardrails for mission-critical outputs.</li>
+                        <li><strong>Engineering Leadership:</strong> Directed a cross-functional agile team of 11 AI/Full-Stack engineers; owned CI/CD deployment pipelines (Docker, GitLab, Kubernetes).</li>
+                        <li><strong>GPU Cluster Management:</strong> Orchestrated large-scale AI training across a 40+ NVIDIA DGX A100 GPU AI Center, enforcing rigorous evaluation and guardrails.</li>
                     </ul>
                 </div>
 
@@ -765,70 +769,59 @@
                     </div>
                     <div class="exp-company">Roads & Transportation Authority (RTA) | Dubai, UAE</div>
                     <ul class="exp-bullets">
-                        <li><strong>NLP Chatbots:</strong> Researched and developed Arabic-oriented NLU models using BERT and TF-IDF for corporate legal chatbots, mapping inquiries to internal datasets.</li>
-                        <li><strong>Simulation & Optimization:</strong> Engineered graph-based clustering optimization for bus route planning and led Reinforcement Learning simulations to reduce urban transit congestion.</li>
+                        <li><strong>NLP & Transit Optimization:</strong> Built Arabic NLU models (BERT) for corporate chatbots and engineered graph-based route clustering & RL traffic simulations.</li>
                     </ul>
                 </div>
 
-                <!-- 2015 - 2019: ML Engineer UKM (Primary) -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Machine Learning Engineer & Master's Researcher</span>
-                        <span class="exp-date">2015 – 2019</span>
+                <!-- 2015 - 2019: ML Engineer UKM (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Machine Learning Engineer & Researcher</strong> · <span class="company">UKM / Global</span>: <span class="desc">Implemented Hadoop/MapReduce NLP pipelines & text categorization models.</span>
                     </div>
-                    <div class="exp-company">UKM & Global Projects | Malaysia</div>
-                    <ul class="exp-bullets">
-                        <li>Implemented large-scale Hadoop and MapReduce distributed pipelines for text categorization, sentiment analysis, and NER systems.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2015 – 2019</span>
                 </div>
 
-                <!-- 2009 - 2015: Al Wahda (1-Line Secondary Role) -->
-                <div class="exp-compact">
-                    <div class="exp-compact-body">
-                        <span class="exp-compact-title">Head of IT & Digital Transformation Lead</span> — 
-                        <span class="exp-compact-company">Al Wahda Private School (UAE)</span>
-                        <div class="exp-compact-desc">Led institutional IT infrastructure, governance, security deployments, and smart classroom digital transformation.</div>
+                <!-- 2009 - 2015: Al Wahda (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Head of IT & Digital Transformation</strong> · <span class="company">Al Wahda</span>: <span class="desc">Led institutional IT infrastructure, governance, security, and smart classroom rollout.</span>
                     </div>
-                    <span class="exp-compact-date">2009 – 2015</span>
+                    <span class="exp-compact-line-date">2009 – 2015</span>
                 </div>
             </div>
 
 
-            <!-- ================= VIEW 2: EDUCATIONAL / ACADEMIC CV ================= -->
+            <!-- ================= VIEW 2: EDUCATIONAL / ACADEMIC CV (1 PAGE FIT) ================= -->
             <div id="view-academic" class="cv-view">
                 <div class="header">
-                    <div class="mode-pill">🎓 Academic Track — Zero Gap Chronology</div>
+                    <div class="mode-pill">🎓 Academic Track · 1-Page Zero-Gap Chronology</div>
                     <h1>Mahmoud Sammour</h1>
                     <h2>Head of AI Engineering & Academic Lead — AI Specialist</h2>
                 </div>
 
                 <p class="summary">
-                    Accomplished AI Academic Leader, University Department Head, and Senior Mentor with over 16 years of combined pedagogical and engineering leadership. Established the region's first AI Engineering Bachelor's Program at UCAS, mentored 300+ students under Google & Udacity initiatives, and conducted cutting-edge doctoral AI research at UTeM with 6 peer-reviewed publications. Experienced in curriculum engineering, faculty development, and bridging academic theory with enterprise AI systems.
+                    AI Academic Leader, Department Head, and Senior Mentor with 16+ years bridging university education and enterprise AI systems. Founded the region's first AI Engineering Bachelor's degree at UCAS, mentored 300+ data scientists under Google & Udacity programs, and authored 6 peer-reviewed papers with doctoral research at UTeM.
                 </p>
 
                 <h3 class="section-title-main">
                     Academic & Educational Leadership
-                    <span class="tagline">2009 — Present (Continuous Timeline)</span>
+                    <span class="tagline">2009 — Present (100% Continuous Timeline)</span>
                 </h3>
 
-                <!-- 2025 - Present: Sand Tech (1-Line Secondary Role) -->
-                <div class="exp-compact">
-                    <div class="exp-compact-body">
-                        <span class="exp-compact-title">Senior Data Scientist / AI Framework Architect</span> — 
-                        <span class="exp-compact-company">Sand Technologies (US Remote)</span>
-                        <div class="exp-compact-desc">Architected scalable enterprise digital twin AI frameworks and predictive ML solutions for utility sectors.</div>
+                <!-- 2025 - Present: Sand Tech (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Senior Data Scientist</strong> · <span class="company">Sand Technologies</span>: <span class="desc">Architected scalable enterprise digital twin AI frameworks and predictive ML solutions.</span>
                     </div>
-                    <span class="exp-compact-date">2025 – Present</span>
+                    <span class="exp-compact-line-date">2025 – Present</span>
                 </div>
 
-                <!-- 2024 - 2025: Confidential NLP (1-Line Secondary Role) -->
-                <div class="exp-compact">
-                    <div class="exp-compact-body">
-                        <span class="exp-compact-title">NLP Consultant (Agentic Architecture)</span> — 
-                        <span class="exp-compact-company">Confidential (KSA Remote)</span>
-                        <div class="exp-compact-desc">Architected LLM orchestration, RAG pipelines, and holographic conversational AI for government clients.</div>
+                <!-- 2024 - 2025: Confidential (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>NLP Consultant</strong> · <span class="company">Confidential (KSA)</span>: <span class="desc">Designed enterprise LLM orchestration, RAG architectures, and holographic chatbots.</span>
                     </div>
-                    <span class="exp-compact-date">2024 – 2025</span>
+                    <span class="exp-compact-line-date">2024 – 2025</span>
                 </div>
 
                 <!-- 2023 - 2025: Udacity AI Mentor (Primary) -->
@@ -839,9 +832,8 @@
                     </div>
                     <div class="exp-company">Udacity (SPARK Project / Google Palestine Launchpad) | USA (Remote)</div>
                     <ul class="exp-bullets">
-                        <li><strong>Global Cohort Mentorship:</strong> Guided over 300 students in mastering fundamental and advanced AI/ML concepts under the SPARK project in collaboration with Google.</li>
-                        <li><strong>Curriculum & Lab Delivery:</strong> Developed hands-on training content for data preprocessing, neural network optimization, feature engineering, and algorithm design.</li>
-                        <li><strong>Exceptional Outcomes:</strong> Provided specialized 1-on-1 coaching, code reviews, and project defense prep, achieving a 90% Nano Degree graduation rate.</li>
+                        <li><strong>Global Cohort Mentorship:</strong> Guided over 300 students in mastering AI concepts, delivering hands-on training for data preprocessing, deep learning, and optimization.</li>
+                        <li><strong>High Completion Rate:</strong> Provided 1-on-1 coaching and project defense prep, achieving a 90% Nano Degree graduation rate.</li>
                     </ul>
                 </div>
 
@@ -853,55 +845,44 @@
                     </div>
                     <div class="exp-company">University College of Applied Sciences (UCAS) | Gaza, Palestine</div>
                     <ul class="exp-bullets">
-                        <li><strong>Program Establishment:</strong> Pioneered and directed the first-ever Artificial Intelligence Engineering Bachelor Program in the region, establishing the full institutional framework.</li>
-                        <li><strong>Curriculum Architecture:</strong> Designed the complete 4-year degree syllabus covering Deep Learning, NLP, Computer Vision, MLOps, Mathematics for AI, and Data Structures.</li>
-                        <li><strong>Academic Supervision:</strong> Supervised faculty members and undergraduate capstone research teams delivering applied AI solutions for healthcare and civil engineering.</li>
+                        <li><strong>Program Establishment:</strong> Pioneered the first AI Engineering Bachelor Program in the region, architecting the 4-year curriculum (Deep Learning, NLP, CV, MLOps).</li>
+                        <li><strong>Academic Supervision:</strong> Supervised faculty and student capstone research teams delivering applied computer vision and machine learning solutions.</li>
                     </ul>
                 </div>
 
-                <!-- 2022 - 2023: Act Hub AI Training (Primary) -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Partner — AI Lead & Lead Instructor</span>
-                        <span class="exp-date">2022 – 2023</span>
+                <!-- 2022 - 2023: Act Hub (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Lead AI Instructor</strong> · <span class="company">Act Hub</span>: <span class="desc">Designed and led intensive applied machine learning bootcamps for 30+ software engineers.</span>
                     </div>
-                    <div class="exp-company">Act Hub | Palestine</div>
-                    <ul class="exp-bullets">
-                        <li>Designed and led intensive AI bootcamp training programs for 30+ aspiring data scientists and software engineers.</li>
-                        <li>Delivered practical, hands-on workshops on predictive modeling, supervised learning, and real-world deployment.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2022 – 2023</span>
                 </div>
 
-                <!-- 2021 - 2022: AVRIOC (1-Line Secondary Role) -->
-                <div class="exp-compact">
-                    <div class="exp-compact-body">
-                        <span class="exp-compact-title">Senior AI Lead & Team Mentor</span> — 
-                        <span class="exp-compact-company">AVRIOC (Abu Dhabi)</span>
-                        <div class="exp-compact-desc">Mentored an 11-member engineering team and managed a 40+ NVIDIA DGX A100 GPU center for enterprise research.</div>
+                <!-- 2021 - 2022: AVRIOC (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>AI Lead & Mentor</strong> · <span class="company">AVRIOC</span>: <span class="desc">Mentored an 11-member engineering team and managed a 40+ DGX A100 GPU AI Center.</span>
                     </div>
-                    <span class="exp-compact-date">2021 – 2022</span>
+                    <span class="exp-compact-line-date">2021 – 2022</span>
                 </div>
 
-                <!-- 2019 - 2021: RTA (1-Line Secondary Role) -->
-                <div class="exp-compact">
-                    <div class="exp-compact-body">
-                        <span class="exp-compact-title">AI Specialist</span> — 
-                        <span class="exp-compact-company">Roads & Transportation Authority (Dubai)</span>
-                        <div class="exp-compact-desc">Researched Arabic BERT NLP systems and graph optimization algorithms for transit networks.</div>
+                <!-- 2019 - 2021: RTA (1-Line Secondary) -->
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>AI Specialist</strong> · <span class="company">RTA Dubai</span>: <span class="desc">Researched Arabic BERT NLP systems and graph optimization algorithms for transit.</span>
                     </div>
-                    <span class="exp-compact-date">2019 – 2021</span>
+                    <span class="exp-compact-line-date">2019 – 2021</span>
                 </div>
 
                 <!-- 2015 - 2019: UKM Master's Researcher (Primary) -->
                 <div class="experience-item">
                     <div class="exp-header">
-                        <span class="exp-title">Master's Researcher & Machine Learning Engineer</span>
+                        <span class="exp-title">Master's Researcher & ML Engineer</span>
                         <span class="exp-date">2015 – 2019</span>
                     </div>
                     <div class="exp-company">National University of Malaysia (UKM) | Malaysia</div>
                     <ul class="exp-bullets">
-                        <li>Conducted deep academic research in predictive modeling, time series mining, and agglomerative hierarchical clustering.</li>
-                        <li>Published multiple peer-reviewed international papers on extreme learning machines and environmental forecasting.</li>
+                        <li>Conducted research in predictive modeling, time series mining, and agglomerative clustering, publishing multiple peer-reviewed papers.</li>
                     </ul>
                 </div>
 
@@ -913,157 +894,109 @@
                     </div>
                     <div class="exp-company">Al Wahda Private School | UAE</div>
                     <ul class="exp-bullets">
-                        <li>Led early digital transformation by integrating smart classrooms, interactive displays, and automated academic management systems.</li>
-                        <li>Trained and upskilled senior faculty and educators to adapt to modern digital pedagogical tools, significantly improving classroom engagement.</li>
+                        <li>Integrated smart classrooms and automated school management systems; trained senior educators in modern digital pedagogical tools.</li>
                     </ul>
                 </div>
 
-                <h3 class="section-title-main">Selected Peer-Reviewed Publications</h3>
-                <div class="publication-item"><strong>DNS tunnelling: a review of features & Comparative Analysis</strong> — Network Security & ML.</div>
-                <div class="publication-item"><strong>Spoken language identification based on enhanced self-adjusting extreme learning machine</strong> — Neural Systems.</div>
-                <div class="publication-item"><strong>Agglomerative hierarchical clustering for ground-level ozone clustering</strong> — Putrajaya, Malaysia.</div>
-                <div class="publication-item"><strong>KLANG VALLEY rainfall forecasting model using time series data mining</strong> — Applied AI.</div>
+                <h3 class="section-title-main">Selected Publications</h3>
+                <div class="publication-item"><strong>DNS tunnelling: review of features & Comparative Analysis</strong> — Cybersecurity & ML.</div>
+                <div class="publication-item"><strong>Spoken language identification based on extreme learning machine</strong> — Neural Systems.</div>
+                <div class="publication-item"><strong>Agglomerative hierarchical clustering for ground-level ozone</strong> — Putrajaya, Malaysia.</div>
             </div>
 
 
             <!-- ================= VIEW 3: FULL COMPREHENSIVE CV ================= -->
             <div id="view-full" class="cv-view">
                 <div class="header">
-                    <div class="mode-pill">📄 Comprehensive Track — Full 16+ Year Career</div>
+                    <div class="mode-pill">📄 Comprehensive Track · Full Career Overview</div>
                     <h1>Mahmoud Sammour</h1>
                     <h2>Strategic AI Architect & Executive Technology Lead</h2>
                 </div>
 
                 <p class="summary">
-                    Executive AI Architect and Technology Lead with 16+ years bridging the gap between C-suite strategy and high-impact AI engineering. Proven track record directing 40+ DGX A100 GPU centers, leading cross-functional teams of 11+ engineers, architecting production LLM/RAG systems, establishing university AI engineering departments, and mentoring 300+ data scientists globally. Holds a PhD in AI focusing on hybrid Genetic Algorithm-Random Forest optimization (99.84% accuracy).
+                    Executive AI Architect with 16+ years bridging C-suite strategy with high-impact AI engineering. Directed 40+ DGX A100 GPU centers, led 11+ AI engineers, built enterprise RAG/LLM pipelines, established university AI engineering departments, and mentored 300+ data scientists. PhD in AI (99.84% accuracy GA-RF model).
                 </p>
 
                 <h3 class="section-title-main">
-                    Complete Professional Experience
-                    <span class="tagline">Chronological Breakdown</span>
+                    Complete Career Timeline (2009 — Present)
                 </h3>
 
                 <!-- 2025 - Present -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Senior Data Scientist / AI Framework Architect</span>
-                        <span class="exp-date">2025 – Present</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Senior Data Scientist</strong> · <span class="company">Sand Technologies (US Remote)</span>: <span class="desc">Engineered digital twin AI frameworks and predictive ML models for utilities.</span>
                     </div>
-                    <div class="exp-company">Sand Technologies | US (Remote)</div>
-                    <ul class="exp-bullets">
-                        <li>Engineered core machine learning algorithms for versatile digital twin solutions in the energy and utilities sector.</li>
-                        <li>Developed a scalable AI framework allowing predictive models to rapidly adapt to enterprise client demands.</li>
-                        <li>Spearheaded POC projects for enterprise and utility clients, translating high-level objectives into production architectures.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2025 – Present</span>
                 </div>
 
                 <!-- 2024 - 2025 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">NLP Consultant (Agentic Architecture Focus)</span>
-                        <span class="exp-date">2024 – 2025</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>NLP Consultant</strong> · <span class="company">Confidential (KSA Remote)</span>: <span class="desc">Architected LLM orchestration, RAG pipelines, and holographic AI for government clients.</span>
                     </div>
-                    <div class="exp-company">Confidential | KSA (Remote)</div>
-                    <ul class="exp-bullets">
-                        <li>Built and refined complex LLM and RAG pipelines for government clients; pioneered holographic chatbot systems.</li>
-                        <li>Conducted deep research and benchmarking on CUDA and LangChain to optimize latency and model throughput.</li>
-                        <li>Authored end-to-end technical specifications, orchestration frameworks, and memory architectures.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2024 – 2025</span>
                 </div>
 
                 <!-- 2023 - 2025 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Session Lead & AI Mentor</span>
-                        <span class="exp-date">2023 – 2025</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Session Lead (AI Mentor)</strong> · <span class="company">Udacity / Google Launchpad</span>: <span class="desc">Guided 300+ students in advanced deep learning and model optimization.</span>
                     </div>
-                    <div class="exp-company">Udacity (SPARK Project / Google Palestine Launchpad) | USA (Remote)</div>
-                    <ul class="exp-bullets">
-                        <li>Guided 300+ students in mastering AI concepts, achieving a 90% Nano Degree graduation rate under Google SPARK.</li>
-                        <li>Authored hands-on training modules for data preprocessing, neural network optimization, and algorithm design.</li>
-                        <li>Served as Hackathon Mentor for Palestine Launchpad innovators building generative AI applications.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2023 – 2025</span>
                 </div>
 
                 <!-- 2022 - 2024 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Head of AI Engineering Bachelor Program</span>
-                        <span class="exp-date">2022 – 2024</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Head of AI Engineering Program</strong> · <span class="company">UCAS</span>: <span class="desc">Pioneered the region's 1st AI Bachelor's degree and authored the complete 4-year syllabus.</span>
                     </div>
-                    <div class="exp-company">University College of Applied Sciences (UCAS) | Gaza, Palestine</div>
-                    <ul class="exp-bullets">
-                        <li>Pioneered and led the region's first-ever Artificial Intelligence Engineering Bachelor's degree program.</li>
-                        <li>Designed the comprehensive 4-year curriculum, managed department faculty, and supervised senior capstone projects.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2022 – 2024</span>
                 </div>
 
                 <!-- 2022 - 2023 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Partner — AI Lead</span>
-                        <span class="exp-date">2022 – 2023</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Partner — AI Lead</strong> · <span class="company">Act Hub</span>: <span class="desc">Directed enterprise ML operations and led intensive bootcamps for 30+ data scientists.</span>
                     </div>
-                    <div class="exp-company">Act Hub | Palestine</div>
-                    <ul class="exp-bullets">
-                        <li>Spearheaded enterprise AI operations, developing predictive models and leading intensive AI bootcamps for 30+ data scientists.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2022 – 2023</span>
                 </div>
 
                 <!-- 2021 - 2022 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Senior AI Programmer / AI Lead</span>
-                        <span class="exp-date">2021 – 2022</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Senior AI Programmer / Lead</strong> · <span class="company">AVRIOC (Abu Dhabi)</span>: <span class="desc">Led 11 AI engineers and managed a 40+ DGX A100 GPU AI Center with MLOps pipelines.</span>
                     </div>
-                    <div class="exp-company">AVRIOC | Abu Dhabi, UAE</div>
-                    <ul class="exp-bullets">
-                        <li>Directed a cross-functional agile team of 11 AI and Full-Stack engineers; owned CI/CD deployment pipelines (Docker, Kubernetes).</li>
-                        <li>Managed large-scale AI training operations across a 40+ NVIDIA DGX A100 GPU AI Center.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2021 – 2022</span>
                 </div>
 
                 <!-- 2019 - 2021 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">AI Specialist</span>
-                        <span class="exp-date">2019 – 2021</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>AI Specialist</strong> · <span class="company">RTA (Dubai)</span>: <span class="desc">Developed Arabic NLP BERT chatbots and reinforcement learning transit optimization.</span>
                     </div>
-                    <div class="exp-company">Roads & Transportation Authority (RTA) | Dubai, UAE</div>
-                    <ul class="exp-bullets">
-                        <li>Developed Arabic NLP systems (BERT) for corporate chatbots; engineered graph-based clustering for transit route optimization.</li>
-                        <li>Led Reinforcement Learning simulations to reduce urban traffic congestion by 40-60%.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2019 – 2021</span>
                 </div>
 
                 <!-- 2015 - 2019 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Machine Learning Engineer & Master's Researcher</span>
-                        <span class="exp-date">2015 – 2019</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>ML Engineer & Researcher</strong> · <span class="company">UKM (Malaysia)</span>: <span class="desc">Built distributed Hadoop/MapReduce NLP pipelines & published time series research.</span>
                     </div>
-                    <div class="exp-company">UKM & Global Projects | Malaysia</div>
-                    <ul class="exp-bullets">
-                        <li>Implemented distributed big data pipelines on Hadoop/MapReduce clusters for NLP and text classification models.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2015 – 2019</span>
                 </div>
 
                 <!-- 2009 - 2015 -->
-                <div class="experience-item">
-                    <div class="exp-header">
-                        <span class="exp-title">Head of IT Department & Digital Transformation Lead</span>
-                        <span class="exp-date">2009 – 2015</span>
+                <div class="exp-compact-line">
+                    <div class="exp-compact-line-text">
+                        <strong>Head of IT Department</strong> · <span class="company">Al Wahda School (UAE)</span>: <span class="desc">Directed campus IT infrastructure, governance, security, and smart classroom tech.</span>
                     </div>
-                    <div class="exp-company">Al Wahda Private School | UAE</div>
-                    <ul class="exp-bullets">
-                        <li>Managed institutional IT governance, server infrastructure, campus networks, and smart classroom digital transformation.</li>
-                    </ul>
+                    <span class="exp-compact-line-date">2009 – 2015</span>
                 </div>
 
-                <h3 class="section-title-main">Publications & Community</h3>
-                <div class="publication-item"><strong>DNS tunnelling: a review of features & Comparative Analysis</strong> — Cybersecurity Journal.</div>
+                <h3 class="section-title-main">Key Publications & Community</h3>
+                <div class="publication-item"><strong>DNS tunnelling: review of features & Comparative Analysis</strong> — Network Security & ML.</div>
                 <div class="publication-item"><strong>Spoken language identification based on extreme learning machine</strong> — Neural Systems.</div>
-                <div class="publication-item"><strong>IT Infrastructure & Digital Support Volunteer</strong> — Al-Utrujjah Center (Ajman, UAE).</div>
+                <div class="publication-item"><strong>IT Infrastructure Volunteer</strong> — Al-Utrujjah Center (Ajman, UAE).</div>
             </div>
 
         </div>
@@ -1089,9 +1022,9 @@
 
             // Update Document Title
             if (viewName === 'technical') {
-                document.title = 'Mahmoud Sammour — Senior AI/ML Engineer CV';
+                document.title = 'Mahmoud Sammour — Senior AI/ML Engineer CV (1-Page)';
             } else if (viewName === 'academic') {
-                document.title = 'Mahmoud Sammour — Academic & Educational CV';
+                document.title = 'Mahmoud Sammour — Academic & Educational CV (1-Page)';
             } else {
                 document.title = 'Mahmoud Sammour — Full Comprehensive CV';
             }
