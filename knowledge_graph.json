@@ -1,0 +1,1216 @@
+{
+  "name": "Mahmoud Sammour",
+  "contact": {
+    "email": "mahmoud.samour@gmail.com",
+    "phone": "+201233382955",
+    "location": "Egypt, Cairo (Remote-ready)",
+    "linkedin": "https://www.linkedin.com/in/mahmoud-s-95359797/",
+    "github": "https://github.com/MahmoudSamour"
+  },
+  "summary": "Strategic AI Architect & Executive Technology Lead with over 16 years of experience in Data and Digital Transformation. Expert in designing and operationalizing production-grade AI systems, specifically focusing on LLM Orchestration, RAG architectures, and Agentic Systems. Proven track record in bridging the gap between high-level C-suite vision and scalable technical execution. Adept at managing large-scale teams (hired/managed 11 AI engineers), leading 40 DGX A100 GPU AI centers, and orchestrating large-scale, mission-critical AI research and development initiatives.",
+  "skills": [
+    {
+      "id": "skill-agentic-llm",
+      "name": "LangChain & Autonomous AI Agents",
+      "category": "Generative AI & LLMs",
+      "proficiency": "Architect",
+      "description": "Designing autonomous multi-agent systems (CrewAI, AutoGen, LangGraph) with tool calling, memory routing, and iterative reflection.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024"
+      ],
+      "validated_by_certs": [
+        "cert-simplilearn-agents",
+        "cert-aws-genai"
+      ]
+    },
+    {
+      "id": "skill-rag",
+      "name": "Retrieval-Augmented Generation (RAG)",
+      "category": "Generative AI & LLMs",
+      "proficiency": "Architect",
+      "description": "Production semantic search pipelines, hybrid sparse/dense retrieval, adaptive chunking, rerankers, and vector DB indexing (Pinecone, pgvector, Milvus).",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024"
+      ],
+      "validated_by_certs": [
+        "cert-simplilearn-agents",
+        "cert-google-ai-prof"
+      ]
+    },
+    {
+      "id": "skill-genai",
+      "name": "Generative AI & Foundation Models",
+      "category": "Generative AI & LLMs",
+      "proficiency": "Architect",
+      "description": "Enterprise LLM integration, foundation model fine-tuning, multimodal applications, and generative AI strategy.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024"
+      ],
+      "validated_by_certs": [
+        "cert-aws-genai",
+        "cert-google-ai-prof"
+      ]
+    },
+    {
+      "id": "skill-llmops",
+      "name": "LLMOps & Prompt Engineering",
+      "category": "Generative AI & LLMs",
+      "proficiency": "Expert",
+      "description": "Structured prompting, few-shot conditioning, automated LLM evaluation benchmarks (LLM-as-a-judge), and production guardrails.",
+      "demonstrated_in_jobs": [
+        "job-confidential-nlp-2024",
+        "job-udacity-mentor-2023"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-planning",
+        "cert-aws-genai"
+      ]
+    },
+    {
+      "id": "skill-chatbots",
+      "name": "Chatbot Development & Conversational AI",
+      "category": "Generative AI & LLMs",
+      "proficiency": "Specialist",
+      "description": "End-to-end interactive conversational bots, holographic AI avatars, IBM Watson integration, and Arabic NLU chatbots.",
+      "demonstrated_in_jobs": [
+        "job-confidential-nlp-2024",
+        "job-rta-dubai-2019"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-prof"
+      ]
+    },
+    {
+      "id": "skill-ai-ml",
+      "name": "Machine Learning (Supervised & Unsupervised)",
+      "category": "Machine Learning & AI",
+      "proficiency": "Mastery",
+      "description": "End-to-end machine learning lifecycle: data framing, feature engineering, cross-validation, and production inference.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-avrioc-dgx-2021",
+        "job-rta-dubai-2019",
+        "job-ml-malaysia-2015"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-prof",
+        "cert-google-ai-fundamentals",
+        "cert-kaggle-ethics",
+        "cert-udemy-python-ds",
+        "cert-udacity-tf"
+      ]
+    },
+    {
+      "id": "skill-deep-learning",
+      "name": "Deep Learning & Neural Networks (ANN / CNN)",
+      "category": "Machine Learning & AI",
+      "proficiency": "Expert",
+      "description": "Convolutional neural networks, recurrent networks, transformer backbones, custom loss formulations, and backpropagation tuning.",
+      "demonstrated_in_jobs": [
+        "job-udacity-mentor-2023",
+        "job-acthub-lead-2022",
+        "job-avrioc-dgx-2021",
+        "job-ml-malaysia-2015",
+        "job-rta-dubai-2019"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-fundamentals",
+        "cert-udacity-tf"
+      ]
+    },
+    {
+      "id": "skill-nlp",
+      "name": "Natural Language Processing (NLP)",
+      "category": "Machine Learning & AI",
+      "proficiency": "Expert",
+      "description": "Transformer models, BERT embeddings, named entity recognition (NER), sentiment classification, and question answering systems.",
+      "demonstrated_in_jobs": [
+        "job-confidential-nlp-2024",
+        "job-rta-dubai-2019",
+        "job-ml-malaysia-2015"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-prof"
+      ]
+    },
+    {
+      "id": "skill-reinforcement-learning",
+      "name": "Reinforcement Learning & Optimization",
+      "category": "Machine Learning & AI",
+      "proficiency": "Specialist",
+      "description": "Dynamic policy gradients, Q-learning, genetic algorithm hybrid metaheuristics, and urban simulation optimization.",
+      "demonstrated_in_jobs": [
+        "job-avrioc-dgx-2021",
+        "job-rta-dubai-2019"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-fundamentals"
+      ]
+    },
+    {
+      "id": "skill-computer-vision",
+      "name": "Computer Vision & Edge Analytics",
+      "category": "Machine Learning & AI",
+      "proficiency": "Advanced",
+      "description": "Real-time edge object detection (YOLO, OpenCV), public transit video surveillance analytics, face mask detection, and video AI synthesis.",
+      "demonstrated_in_jobs": [
+        "job-rta-dubai-2019",
+        "job-confidential-nlp-2024",
+        "job-alwahda-it-2009"
+      ],
+      "validated_by_certs": [
+        "cert-udacity-tf"
+      ]
+    },
+    {
+      "id": "skill-scikit-learn",
+      "name": "Scikit-Learn, Random Forest & XGBoost",
+      "category": "Machine Learning & AI",
+      "proficiency": "Mastery",
+      "description": "Tree ensembles, gradient boosting, hyperparameter optimization, model interpretation (SHAP), and high-accuracy classification.",
+      "demonstrated_in_jobs": [
+        "job-ml-malaysia-2015",
+        "job-sand-tech-2025",
+        "job-rta-dubai-2019"
+      ],
+      "validated_by_certs": [
+        "cert-udemy-python-ds",
+        "cert-google-ai-data"
+      ]
+    },
+    {
+      "id": "skill-tensorflow-keras",
+      "name": "TensorFlow, Keras & PyTorch",
+      "category": "Machine Learning & AI",
+      "proficiency": "Expert",
+      "description": "Model development and distributed training in TensorFlow and PyTorch, custom training loops, and ONNX deployment.",
+      "demonstrated_in_jobs": [
+        "job-acthub-lead-2022",
+        "job-avrioc-dgx-2021",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-udacity-tf"
+      ]
+    },
+    {
+      "id": "skill-applied-research",
+      "name": "Applied AI Research & PhD Innovation",
+      "category": "Machine Learning & AI",
+      "proficiency": "PhD Authority",
+      "description": "Doctoral research at UTeM: payload-agnostic hybrid GA-RF network security model achieving 99.84% accuracy and 53% faster training.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-rta-dubai-2019"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-prof",
+        "cert-google-ai-research"
+      ]
+    },
+    {
+      "id": "skill-responsible-ai",
+      "name": "Responsible AI & Algorithmic Ethics",
+      "category": "Machine Learning & AI",
+      "proficiency": "Specialist",
+      "description": "Fairness testing, mitigation of algorithmic bias, model explainability, privacy-preserving machine learning, and AI compliance.",
+      "demonstrated_in_jobs": [
+        "job-rta-dubai-2019",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-fundamentals",
+        "cert-kaggle-ethics"
+      ]
+    },
+    {
+      "id": "skill-data-analysis",
+      "name": "Data Science & Advanced Analytics",
+      "category": "Data Science & Analytics",
+      "proficiency": "Mastery",
+      "description": "Exploratory data analysis, statistical inference, hypothesis testing, anomaly detection, and business metric translation.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-rta-dubai-2019",
+        "job-ml-malaysia-2015"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-data",
+        "cert-udemy-stats"
+      ]
+    },
+    {
+      "id": "skill-predictive-modeling",
+      "name": "Predictive Modeling & Forecasting",
+      "category": "Data Science & Analytics",
+      "proficiency": "Expert",
+      "description": "Time-series forecasting, survival regression, failure probability prediction, and digital twin state modeling.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-rta-dubai-2019"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-data",
+        "cert-udemy-stats"
+      ]
+    },
+    {
+      "id": "skill-probability-stats",
+      "name": "Probability & Mathematical Statistics",
+      "category": "Data Science & Analytics",
+      "proficiency": "Expert",
+      "description": "Bayesian inference, probability distributions, variance reduction, regression analysis, and stochastic modeling.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-ml-malaysia-2015"
+      ],
+      "validated_by_certs": [
+        "cert-udemy-stats"
+      ]
+    },
+    {
+      "id": "skill-pandas-numpy",
+      "name": "pandas & NumPy Data Manipulation",
+      "category": "Data Science & Analytics",
+      "proficiency": "Mastery",
+      "description": "High-performance vector operations, multidimensional arrays, data wrangling, aggregation pipelines, and memory optimization.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024",
+        "job-ml-malaysia-2015"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-data",
+        "cert-udacity-tf",
+        "cert-udemy-numpy"
+      ]
+    },
+    {
+      "id": "skill-data-viz",
+      "name": "Data Visualization & Dashboards",
+      "category": "Data Science & Analytics",
+      "proficiency": "Advanced",
+      "description": "Interactive data storytelling, visual analytics dashboards, Matplotlib/Seaborn/Plotly charts for technical and executive audiences.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-rta-dubai-2019"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-data"
+      ]
+    },
+    {
+      "id": "skill-cluster-analysis",
+      "name": "Cluster Analysis & Pattern Discovery",
+      "category": "Data Science & Analytics",
+      "proficiency": "Specialist",
+      "description": "Hierarchical clustering, k-means, DBSCAN, and dynamic time warping (DTW) for route optimization and spatial pattern detection.",
+      "demonstrated_in_jobs": [
+        "job-rta-dubai-2019",
+        "job-ml-malaysia-2015"
+      ],
+      "validated_by_certs": [
+        "cert-udemy-python-ds"
+      ]
+    },
+    {
+      "id": "skill-sql",
+      "name": "SQL & Relational Databases",
+      "category": "Data Science & Analytics",
+      "proficiency": "Advanced",
+      "description": "Complex multi-table queries, window functions, index optimization, stored procedures, and analytical SQL pipelines.",
+      "demonstrated_in_jobs": [
+        "job-ml-malaysia-2015",
+        "job-sand-tech-2025",
+        "job-alwahda-it-2009"
+      ],
+      "validated_by_certs": [
+        "cert-deeplearning-lifecycle"
+      ]
+    },
+    {
+      "id": "skill-python",
+      "name": "Python (Production Software Engineering)",
+      "category": "Engineering & MLOps",
+      "proficiency": "Mastery",
+      "description": "Clean modular architecture, object-oriented design, async concurrency, package authoring, and robust testing.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-udacity-mentor-2023",
+        "job-ml-malaysia-2015",
+        "job-confidential-nlp-2024",
+        "job-avrioc-dgx-2021"
+      ],
+      "validated_by_certs": [
+        "cert-udacity-tf",
+        "cert-udemy-numpy",
+        "cert-udemy-python-ds"
+      ]
+    },
+    {
+      "id": "skill-cpp-csharp",
+      "name": "C++, C# & Java",
+      "category": "Engineering & MLOps",
+      "proficiency": "Advanced",
+      "description": "Object-oriented software systems, algorithm implementation, low-level memory performance, and enterprise desktop/backend apps.",
+      "demonstrated_in_jobs": [
+        "job-ml-malaysia-2015",
+        "job-alwahda-it-2009"
+      ],
+      "validated_by_certs": [
+        "cert-microsoft-mcitp"
+      ]
+    },
+    {
+      "id": "skill-cuda-hpc",
+      "name": "CUDA & High-Performance Computing (DGX A100)",
+      "category": "Engineering & MLOps",
+      "proficiency": "Advanced",
+      "description": "Hardware-accelerated compute, GPU memory bandwidth optimization, and orchestrating 40+ NVIDIA DGX A100 GPU servers.",
+      "demonstrated_in_jobs": [
+        "job-confidential-nlp-2024",
+        "job-avrioc-dgx-2021"
+      ],
+      "validated_by_certs": [
+        "cert-deeplearning-mlops"
+      ]
+    },
+    {
+      "id": "skill-mlops",
+      "name": "MLOps & Continuous Delivery for ML",
+      "category": "Engineering & MLOps",
+      "proficiency": "Expert",
+      "description": "Model serving, registry governance, concept drift detection, automated retraining triggers, and latency SLAs.",
+      "demonstrated_in_jobs": [
+        "job-avrioc-dgx-2021",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-deeplearning-lifecycle",
+        "cert-deeplearning-mlops"
+      ]
+    },
+    {
+      "id": "skill-cicd",
+      "name": "CI/CD & Containerization (Docker, Kubernetes)",
+      "category": "Engineering & MLOps",
+      "proficiency": "Expert",
+      "description": "Dockerized microservices, Kubernetes cluster orchestration, GitLab CI pipelines, automated testing, and zero-downtime rollouts.",
+      "demonstrated_in_jobs": [
+        "job-avrioc-dgx-2021",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-deeplearning-mlops"
+      ]
+    },
+    {
+      "id": "skill-api-dev",
+      "name": "API Development & Microservices",
+      "category": "Engineering & MLOps",
+      "proficiency": "Expert",
+      "description": "RESTful endpoints, FastAPI/Flask services, asynchronous streaming responses for LLMs, and OpenAPI documentation.",
+      "demonstrated_in_jobs": [
+        "job-confidential-nlp-2024",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-aws-genai"
+      ]
+    },
+    {
+      "id": "skill-github",
+      "name": "GitHub & Git Version Control",
+      "category": "Engineering & MLOps",
+      "proficiency": "Mastery",
+      "description": "Branching strategies, pull request reviews, automated CI workflows, and multi-developer repository governance.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024",
+        "job-avrioc-dgx-2021"
+      ],
+      "validated_by_certs": [
+        "cert-udacity-tf"
+      ]
+    },
+    {
+      "id": "skill-etl",
+      "name": "ETL Pipelines & Data Ingestion",
+      "category": "Engineering & MLOps",
+      "proficiency": "Advanced",
+      "description": "Designing scalable batch and streaming ETL extraction pipelines, automated validation schemas, and cleaning pipelines.",
+      "demonstrated_in_jobs": [
+        "job-ml-malaysia-2015",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-deeplearning-lifecycle"
+      ]
+    },
+    {
+      "id": "skill-aws",
+      "name": "Amazon Web Services (AWS Cloud & AI)",
+      "category": "Cloud & Big Data",
+      "proficiency": "Advanced",
+      "description": "AWS Bedrock, SageMaker, EC2 compute scaling, S3 storage architectures, and cloud security IAM policies.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024"
+      ],
+      "validated_by_certs": [
+        "cert-aws-genai",
+        "cert-aws-cloud-prac"
+      ]
+    },
+    {
+      "id": "skill-cloud-gcp",
+      "name": "Google Cloud & Multi-Cloud Infrastructure",
+      "category": "Cloud & Big Data",
+      "proficiency": "Advanced",
+      "description": "Google Cloud AI, Azure ML, multi-cloud deployment paradigms, serverless compute, and cost-efficient scaling.",
+      "demonstrated_in_jobs": [
+        "job-udacity-mentor-2023",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-prof",
+        "cert-google-ai-fundamentals"
+      ]
+    },
+    {
+      "id": "skill-bigdata-spark",
+      "name": "Apache Spark, Hadoop & MapReduce",
+      "category": "Cloud & Big Data",
+      "proficiency": "Advanced",
+      "description": "Distributed data processing on Linux clusters, PySpark transformations, big data querying, and scalable ML feature pipelines.",
+      "demonstrated_in_jobs": [
+        "job-rta-dubai-2019",
+        "job-ml-malaysia-2015"
+      ],
+      "validated_by_certs": [
+        "cert-deeplearning-lifecycle"
+      ]
+    },
+    {
+      "id": "skill-enterprise-systems",
+      "name": "Enterprise Systems & Digital Twins",
+      "category": "Cloud & Big Data",
+      "proficiency": "Architect",
+      "description": "Architecting resilient digital twins for utilities and energy sectors, integrating physical sensor telemetry with ML simulation.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-avrioc-dgx-2021"
+      ],
+      "validated_by_certs": [
+        "cert-microsoft-mcitp"
+      ]
+    },
+    {
+      "id": "skill-rpa-automation",
+      "name": "Robotic Process Automation (RPA)",
+      "category": "Cloud & Big Data",
+      "proficiency": "Advanced",
+      "description": "UiPath Studio Web automation workflows, business process automation, task assessment, and human-robot collaboration.",
+      "demonstrated_in_jobs": [
+        "job-alwahda-it-2009",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-uipath-automation"
+      ]
+    },
+    {
+      "id": "skill-networking",
+      "name": "Networking & Infrastructure (CCNA)",
+      "category": "Cloud & Big Data",
+      "proficiency": "Specialist",
+      "description": "Cisco network topology design, routing protocols, DNS packet inspection, network defense, and high-availability setups.",
+      "demonstrated_in_jobs": [
+        "job-alwahda-it-2009"
+      ],
+      "validated_by_certs": [
+        "cert-cisco-ccna"
+      ]
+    },
+    {
+      "id": "skill-linux-systems",
+      "name": "Linux Systems Administration & IT Governance",
+      "category": "Cloud & Big Data",
+      "proficiency": "Mastery",
+      "description": "Enterprise Linux server administration, shell scripting, cluster networking, security auditing, and IT policies.",
+      "demonstrated_in_jobs": [
+        "job-ml-malaysia-2015",
+        "job-alwahda-it-2009"
+      ],
+      "validated_by_certs": [
+        "cert-cisco-ccna",
+        "cert-microsoft-mcitp"
+      ]
+    },
+    {
+      "id": "skill-strategic-leadership",
+      "name": "Strategic AI Leadership & Management",
+      "category": "Leadership & Strategy",
+      "proficiency": "Executive Lead",
+      "description": "Translating executive C-suite objectives into concrete technical roadmaps, budget allocation, and high-impact AI strategy.",
+      "demonstrated_in_jobs": [
+        "job-acthub-lead-2022",
+        "job-avrioc-dgx-2021",
+        "job-alwahda-it-2009",
+        "job-sand-tech-2025"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-planning",
+        "cert-ibm-agility"
+      ]
+    },
+    {
+      "id": "skill-solution-arch",
+      "name": "Solution & AI Architecture Design",
+      "category": "Leadership & Strategy",
+      "proficiency": "Architect",
+      "description": "Authoring technical specifications, end-to-end system architectures, workflow blueprints, and non-functional requirements.",
+      "demonstrated_in_jobs": [
+        "job-confidential-nlp-2024",
+        "job-sand-tech-2025",
+        "job-avrioc-dgx-2021"
+      ],
+      "validated_by_certs": [
+        "cert-aws-genai",
+        "cert-deeplearning-mlops"
+      ]
+    },
+    {
+      "id": "skill-digital-transformation",
+      "name": "Digital Transformation Strategies",
+      "category": "Leadership & Strategy",
+      "proficiency": "Executive Lead",
+      "description": "Guiding enterprise digital migration, automating manual legacy processes, and instilling data-driven decision culture.",
+      "demonstrated_in_jobs": [
+        "job-rta-dubai-2019",
+        "job-alwahda-it-2009",
+        "job-acthub-lead-2022"
+      ],
+      "validated_by_certs": [
+        "cert-ibm-agility",
+        "cert-uipath-automation"
+      ]
+    },
+    {
+      "id": "skill-team-mentoring",
+      "name": "Team Leadership, Mentoring & Recruitment",
+      "category": "Leadership & Strategy",
+      "proficiency": "Executive Lead",
+      "description": "Hiring, leading and mentoring 11+ AI engineers, session lead for 300+ students in Google SPARK (90% completion rate), and curriculum design.",
+      "demonstrated_in_jobs": [
+        "job-udacity-mentor-2023",
+        "job-acthub-lead-2022",
+        "job-avrioc-dgx-2021"
+      ],
+      "validated_by_certs": [
+        "cert-udacity-mentor",
+        "cert-udacity-tf"
+      ]
+    },
+    {
+      "id": "skill-cross-functional",
+      "name": "Cross-Functional Collaboration & Agile Delivery",
+      "category": "Leadership & Strategy",
+      "proficiency": "Executive Lead",
+      "description": "Unifying product managers, data scientists, MLOps, and software engineers in rapid sprint delivery cycles.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024",
+        "job-avrioc-dgx-2021"
+      ],
+      "validated_by_certs": [
+        "cert-ibm-agility"
+      ]
+    },
+    {
+      "id": "skill-stakeholder-mgmt",
+      "name": "Stakeholder Management & C-Suite Advisory",
+      "category": "Leadership & Strategy",
+      "proficiency": "Executive Lead",
+      "description": "Presenting complex AI capabilities simply to non-technical stakeholders, driving consensus, and vendor negotiations.",
+      "demonstrated_in_jobs": [
+        "job-sand-tech-2025",
+        "job-confidential-nlp-2024",
+        "job-alwahda-it-2009"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-writing"
+      ]
+    },
+    {
+      "id": "skill-consulting",
+      "name": "AI Technology Consulting",
+      "category": "Leadership & Strategy",
+      "proficiency": "Executive Lead",
+      "description": "Advising government entities and multinational enterprises on feasibility, technology selection, and ROI of AI deployments.",
+      "demonstrated_in_jobs": [
+        "job-confidential-nlp-2024",
+        "job-acthub-lead-2022"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-research",
+        "cert-aws-genai"
+      ]
+    },
+    {
+      "id": "skill-communication",
+      "name": "Executive Communication & Technical Writing",
+      "category": "Leadership & Strategy",
+      "proficiency": "Mastery",
+      "description": "Authoring publication papers, patent-level dissertations, architectural whitepapers, and public conference presentations.",
+      "demonstrated_in_jobs": [
+        "job-udacity-mentor-2023",
+        "job-confidential-nlp-2024"
+      ],
+      "validated_by_certs": [
+        "cert-google-ai-writing",
+        "cert-udacity-mentor"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "job-sand-tech-2025",
+      "title": "Senior Data Scientist",
+      "company": "Sand Technologies",
+      "location": "US (Remote)",
+      "start_date": "2025",
+      "end_date": "current",
+      "skills_applied": [
+        "skill-predictive-modeling",
+        "skill-rag",
+        "skill-agentic-llm",
+        "skill-genai",
+        "skill-aws",
+        "skill-python",
+        "skill-data-analysis",
+        "skill-enterprise-systems",
+        "skill-cross-functional",
+        "skill-stakeholder-mgmt"
+      ],
+      "highlights": [
+        "Engineered core machine learning algorithms for a versatile digital twin solution tailored for the energy and utilities sector.",
+        "Developed a scalable AI framework allowing the digital twin to rapidly adapt to diverse client demands.",
+        "Spearheaded POC projects for government and utility clients, translating high-level objectives into production-ready models.",
+        "Collaborated with engineers and project managers to ensure seamless integration of AI solutions into enterprise architecture."
+      ]
+    },
+    {
+      "id": "job-confidential-nlp-2024",
+      "title": "NLP Consultant",
+      "company": "Confidential",
+      "location": "KSA (Remote)",
+      "start_date": "2024",
+      "end_date": "2025",
+      "skills_applied": [
+        "skill-agentic-llm",
+        "skill-rag",
+        "skill-genai",
+        "skill-llmops",
+        "skill-chatbots",
+        "skill-nlp",
+        "skill-cuda-hpc",
+        "skill-api-dev",
+        "skill-consulting",
+        "skill-solution-arch"
+      ],
+      "highlights": [
+        "Built and refined Large Language Models (LLMs) and RAG systems to tackle complex challenges for government clients.",
+        "Pioneered the development of holographic chatbots and video AI generation.",
+        "Conducted deep research on CUDA and LangChain to benchmark AI use cases.",
+        "Authored design documents, specifications, and reports to align AI initiatives with strategic goals."
+      ]
+    },
+    {
+      "id": "job-udacity-mentor-2023",
+      "title": "Session Lead (Mentor) – Udacity",
+      "company": "Udacity",
+      "location": "USA (Remote)",
+      "start_date": "2023",
+      "end_date": "2025",
+      "skills_applied": [
+        "skill-team-mentoring",
+        "skill-deep-learning",
+        "skill-python",
+        "skill-llmops",
+        "skill-communication",
+        "skill-cloud-gcp"
+      ],
+      "highlights": [
+        "Guided over 300 students in mastering core AI concepts under the SPARK project (Palestine Launchpad with Google).",
+        "Developed hands-on training content for data preprocessing, model optimization, and algorithm design.",
+        "Provided specialized one-on-one mentorship, achieving a 90% Nano Degree completion rate."
+      ]
+    },
+    {
+      "id": "job-acthub-lead-2022",
+      "title": "Partner – AI Lead",
+      "company": "Act Hub",
+      "location": "Palestine",
+      "start_date": "2022",
+      "end_date": "2023",
+      "skills_applied": [
+        "skill-strategic-leadership",
+        "skill-team-mentoring",
+        "skill-tensorflow-keras",
+        "skill-deep-learning",
+        "skill-consulting"
+      ],
+      "highlights": [
+        "Spearheaded enterprise AI operations, developing ML models to solve complex real-world challenges.",
+        "Designed and led intensive AI training programs for 30+ aspiring data scientists.",
+        "Collaborated with cross-functional teams to integrate AI solutions into organizational workflows."
+      ]
+    },
+    {
+      "id": "job-avrioc-dgx-2021",
+      "title": "Senior AI Programmer – AI Lead",
+      "company": "AVRIOC",
+      "location": "Abu Dhabi, UAE",
+      "start_date": "2021",
+      "end_date": "2022",
+      "skills_applied": [
+        "skill-strategic-leadership",
+        "skill-cuda-hpc",
+        "skill-mlops",
+        "skill-cicd",
+        "skill-reinforcement-learning",
+        "skill-deep-learning",
+        "skill-tensorflow-keras",
+        "skill-enterprise-systems"
+      ],
+      "highlights": [
+        "Directed high-impact, enterprise-grade AI research and development initiatives, fine-tuning reinforcement learning and NLP models.",
+        "Directed a cross-functional agile team of 11 specialists (ML Engineers, Developers, MLOps).",
+        "Orchestrated large-scale AI training by managing a 40+ NVIDIA DGX A100 GPU AI Center.",
+        "Engineered robust CI/CD pipelines utilizing Docker, Kubernetes, and GitLab."
+      ]
+    },
+    {
+      "id": "job-rta-dubai-2019",
+      "title": "Artificial Intelligence Specialist",
+      "company": "Roads & Transportation Authority (RTA)",
+      "location": "Dubai, UAE",
+      "start_date": "2019",
+      "end_date": "2021",
+      "skills_applied": [
+        "skill-reinforcement-learning",
+        "skill-predictive-modeling",
+        "skill-computer-vision",
+        "skill-bigdata-spark",
+        "skill-cluster-analysis",
+        "skill-nlp",
+        "skill-digital-transformation"
+      ],
+      "highlights": [
+        "Developed advanced AI algorithms to automate and enhance core RTA functions.",
+        "Engineered graph-based clustering optimization for bus route planning (13% cost reduction potential).",
+        "Led simulation projects using Reinforcement Learning to reduce urban congestion by 40-60%.",
+        "Researched and developed an Arabic-oriented NLU model for legal and corporate chatbots using BERT."
+      ]
+    },
+    {
+      "id": "job-ml-malaysia-2015",
+      "title": "Machine Learning Engineer",
+      "company": "Remote",
+      "location": "Malaysia",
+      "start_date": "2015",
+      "end_date": "2019",
+      "skills_applied": [
+        "skill-bigdata-spark",
+        "skill-deep-learning",
+        "skill-python",
+        "skill-sql",
+        "skill-etl",
+        "skill-linux-systems",
+        "skill-scikit-learn"
+      ],
+      "highlights": [
+        "Developed and fine-tuned ML models for global projects (text categorization, sentiment analysis).",
+        "Implemented large-scale Hadoop and MapReduce solutions on Linux/Windows clusters.",
+        "Engineered supervised and unsupervised learning models for NER and QA systems."
+      ]
+    },
+    {
+      "id": "job-alwahda-it-2009",
+      "title": "Head of IT Department / System Admin",
+      "company": "Al Wahda Private School",
+      "location": "UAE",
+      "start_date": "2009",
+      "end_date": "2015",
+      "skills_applied": [
+        "skill-strategic-leadership",
+        "skill-networking",
+        "skill-linux-systems",
+        "skill-digital-transformation",
+        "skill-rpa-automation"
+      ],
+      "highlights": [
+        "Created and deployed comprehensive IT policies and managed organizational reporting.",
+        "Maintained and optimized critical hardware and led strategic vendor negotiations.",
+        "Supervised installation of security surveillance projects (CCTV, VDR)."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Doctor of Philosophy (PhD) in Artificial Intelligence",
+      "institution": "Universiti Teknikal Malaysia Melaka (UTeM)",
+      "year": "Expected 2026",
+      "details": "Dissertation: Enhanced Feature Engineering and Advanced Random Forest with Genetic Algorithm for DNS Tunneling Detection. Developed a payload-agnostic hybrid GA-RF model achieving 99.84% accuracy and a 53% decrease in training time. Optimized feature space to 10 features for high-performance enterprise network security."
+    },
+    {
+      "degree": "Masters in Artificial Intelligence",
+      "institution": "National University of Malaysia (UKM)",
+      "year": "",
+      "details": "Focused on advanced AI concepts, predictive modeling, and system architectures."
+    }
+  ],
+  "volunteering": [
+    {
+      "role": "IT Infrastructure & Digital Support Volunteer",
+      "organization": "Al-Utrujjah Center for Quran Memorization (مركز الأترجة لتحفيظ القرآن الكريم)",
+      "location": "Ajman, UAE",
+      "details": "Installed and managed Wi-Fi networks, computers, projectors, and software applications to support community education."
+    }
+  ],
+  "awards": [
+    {
+      "title": "Malaysian International Scholarship",
+      "organization": "Ministry of Higher Education, Malaysia"
+    },
+    {
+      "title": "UTeM ZAMALAH Fellowship",
+      "organization": "Universiti Teknikal Malaysia Melaka"
+    }
+  ],
+  "publications": [
+    "Spoken language identification based on enhanced self-adjusting extreme learning machine.",
+    "Agglomerative hierarchical clustering for ground-level ozone clustering in Putrajaya, Malaysia.",
+    "DNS tunnelling: a review of features & Comparative Analysis.",
+    "KLANG VALLEY rainfall forecasting model using time series data mining.",
+    "Data dissemination-based clustering techniques for VANETs.",
+    "Modified Dynamic Time Warping for Hierarchical Clustering."
+  ],
+  "articles": [
+    {
+      "title": "Empowering Palestinian Innovators",
+      "date": "2026-07",
+      "platform": "LinkedIn",
+      "url": "#",
+      "summary": "Mentored at the Palestine Launchpad Hackathon. The energy was electric as participants built AI-driven solutions to tackle real-world challenges."
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-aws-genai",
+      "title": "AWS Partner: Generative AI Essentials",
+      "issuer": "Amazon Web Services (AWS)",
+      "year": "2026",
+      "credential_id": "921df50b-8919-4da7-a59a-17d307a57dda",
+      "url": "https://skillbuilder.aws/921df50b-8919-4da7-a59a-17d307a57dda",
+      "badge_icon": "☁️",
+      "description": "Essential generative AI architectures, foundational models on AWS, Bedrock, and enterprise GenAI application design.",
+      "skills_validated": [
+        "skill-genai",
+        "skill-aws",
+        "skill-solution-arch"
+      ]
+    },
+    {
+      "id": "cert-google-ai-prof",
+      "title": "Google AI Professional Certificate",
+      "issuer": "Google",
+      "year": "2026",
+      "credential_id": "FFSZEEBULG13",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/FFSZEEBULG13",
+      "badge_icon": "🌐",
+      "description": "Comprehensive professional credential in generative AI, applied machine learning systems, and enterprise Google AI services.",
+      "skills_validated": [
+        "skill-ai-ml",
+        "skill-genai",
+        "skill-cloud-gcp",
+        "skill-applied-research"
+      ]
+    },
+    {
+      "id": "cert-google-ai-data",
+      "title": "AI for Data Analysis",
+      "issuer": "Google",
+      "year": "2026",
+      "credential_id": "EM9J6WAVYA37",
+      "url": "https://www.coursera.org/account/accomplishments/records/EM9J6WAVYA37",
+      "badge_icon": "📊",
+      "description": "Leveraging modern AI systems to process, analyze, and synthesize large-scale enterprise datasets and uncover predictive patterns.",
+      "skills_validated": [
+        "skill-data-analysis",
+        "skill-predictive-modeling",
+        "skill-pandas-numpy"
+      ]
+    },
+    {
+      "id": "cert-google-ai-writing",
+      "title": "AI for Writing and Communicating",
+      "issuer": "Google",
+      "year": "2026",
+      "credential_id": "XAV3ELOBEQIS",
+      "url": "https://www.coursera.org/account/accomplishments/records/XAV3ELOBEQIS",
+      "badge_icon": "✍️",
+      "description": "AI-augmented professional communication, executive reporting, technical documentation, and strategic stakeholder presentations.",
+      "skills_validated": [
+        "skill-communication",
+        "skill-stakeholder-mgmt"
+      ]
+    },
+    {
+      "id": "cert-google-ai-research",
+      "title": "AI for Research and Insights",
+      "issuer": "Google",
+      "year": "2026",
+      "credential_id": "BBS0QP6UQ71E",
+      "url": "https://www.coursera.org/account/accomplishments/records/BBS0QP6UQ71E",
+      "badge_icon": "🔬",
+      "description": "Using AI models for deep domain literature synthesis, market intelligence, quantitative benchmarking, and rapid discovery.",
+      "skills_validated": [
+        "skill-applied-research",
+        "skill-consulting"
+      ]
+    },
+    {
+      "id": "cert-google-ai-planning",
+      "title": "AI for Brainstorming and Planning",
+      "issuer": "Google",
+      "year": "2026",
+      "credential_id": "9KEAX1TDADV8",
+      "url": "https://www.coursera.org/account/accomplishments/records/9KEAX1TDADV8",
+      "badge_icon": "💡",
+      "description": "Frameworks for AI-assisted project planning, strategic ideation, product prototyping, and risk mitigation.",
+      "skills_validated": [
+        "skill-strategic-leadership",
+        "skill-llmops"
+      ]
+    },
+    {
+      "id": "cert-google-ai-fundamentals",
+      "title": "AI Fundamentals",
+      "issuer": "Google",
+      "year": "2026",
+      "credential_id": "V34VO6MV0NCB",
+      "url": "https://www.coursera.org/account/accomplishments/records/V34VO6MV0NCB",
+      "badge_icon": "🎓",
+      "description": "Core concepts of artificial intelligence, machine learning algorithms, model evaluation, and societal implications.",
+      "skills_validated": [
+        "skill-ai-ml",
+        "skill-responsible-ai",
+        "skill-deep-learning"
+      ]
+    },
+    {
+      "id": "cert-ibm-agility",
+      "title": "Delivering Quality Work with Agility",
+      "issuer": "IBM",
+      "year": "2025",
+      "credential_id": "OL8DLIVYUAVR",
+      "url": "https://www.coursera.org/account/accomplishments/verify/OL8DLIVYUAVR",
+      "badge_icon": "⚡",
+      "description": "Agile project execution, iterative software delivery, quality engineering standards, and team velocity optimization.",
+      "skills_validated": [
+        "skill-cross-functional",
+        "skill-strategic-leadership",
+        "skill-digital-transformation"
+      ]
+    },
+    {
+      "id": "cert-simplilearn-agents",
+      "title": "AI Agents for Beginners & Autonomous Workflows",
+      "issuer": "Simplilearn",
+      "year": "2025",
+      "credential_id": "VQXiefqtsUb",
+      "url": "https://simpli-web.app.link/e/VQXiefqtsUb",
+      "badge_icon": "🤖",
+      "description": "Architectures of autonomous AI agents, tool integration, multi-agent frameworks, and autonomous task loops.",
+      "skills_validated": [
+        "skill-agentic-llm",
+        "skill-rag"
+      ]
+    },
+    {
+      "id": "cert-uipath-automation",
+      "title": "Introduction to Automation (RPA)",
+      "issuer": "UiPath",
+      "year": "2024",
+      "badge_icon": "🤖",
+      "url": "https://www.uipath.com/",
+      "description": "UiPath Automation Cloud, human-robot collaboration, Studio Web automation templates, and assessing tasks for RPA.",
+      "skills_validated": [
+        "skill-rpa-automation",
+        "skill-digital-transformation"
+      ]
+    },
+    {
+      "id": "cert-udacity-tf",
+      "title": "AI Programming with Python and TensorFlow",
+      "issuer": "Udacity (Palestine Launchpad with Google)",
+      "year": "2024",
+      "credential_id": "89bdc284-113d-11ef-a43c-6f7831da96c2",
+      "url": "https://confirm.udacity.com/e/89bdc284-113d-11ef-a43c-6f7831da96c2",
+      "badge_icon": "🧠",
+      "description": "Rigorous hands-on deep learning: neural networks, NumPy/pandas data handling, backpropagation, and PyTorch/TensorFlow implementations.",
+      "skills_validated": [
+        "skill-python",
+        "skill-deep-learning",
+        "skill-tensorflow-keras",
+        "skill-pandas-numpy",
+        "skill-github"
+      ]
+    },
+    {
+      "id": "cert-udacity-mentor",
+      "title": "Connect Mentorship",
+      "issuer": "Udacity",
+      "year": "2023",
+      "credential_id": "bea0e354-e9a8-11ed-b47e-236a4bd74cb3",
+      "url": "https://confirm.udacity.com/e/bea0e354-e9a8-11ed-b47e-236a4bd74cb3",
+      "badge_icon": "👥",
+      "description": "Pedagogical mentoring, student guidance, code review standards, and tracking learner success (achieved 90% completion rate).",
+      "skills_validated": [
+        "skill-team-mentoring",
+        "skill-communication"
+      ]
+    },
+    {
+      "id": "cert-kaggle-ethics",
+      "title": "Intro to AI Ethics",
+      "issuer": "Kaggle",
+      "year": "2022",
+      "credential_id": "mahmoudsammour/intro-to-ai-ethics",
+      "url": "https://www.kaggle.com/learn/certification/mahmoudsammour/intro-to-ai-ethics",
+      "badge_icon": "⚖️",
+      "description": "Fairness, algorithmic bias evaluation, interpretability, and responsible AI system governance.",
+      "skills_validated": [
+        "skill-responsible-ai",
+        "skill-ai-ml"
+      ]
+    },
+    {
+      "id": "cert-aws-cloud-prac",
+      "title": "AWS Cloud Practitioner Essentials",
+      "issuer": "Amazon Web Services (AWS)",
+      "year": "2022",
+      "badge_icon": "☁️",
+      "url": "https://aws.amazon.com/",
+      "description": "Core AWS cloud architecture, security, compute (EC2/Lambda), storage (S3), databases, and cloud billing.",
+      "skills_validated": [
+        "skill-aws"
+      ]
+    },
+    {
+      "id": "cert-udemy-stats",
+      "title": "Statistics for Data Science and Business Analytics",
+      "issuer": "Udemy",
+      "year": "2021",
+      "credential_id": "UC-d5e38e0c-8b14-445c-a5e2-35c6e866d7cf",
+      "url": "https://www.udemy.com/certificate/UC-d5e38e0c-8b14-445c-a5e2-35c6e866d7cf/",
+      "badge_icon": "📈",
+      "description": "Hypothesis testing, probability distributions, regression modeling, and statistical inferential analytics for business decisions.",
+      "skills_validated": [
+        "skill-probability-stats",
+        "skill-data-analysis",
+        "skill-predictive-modeling"
+      ]
+    },
+    {
+      "id": "cert-udemy-numpy",
+      "title": "NumPy Library for Data Science (All in One)",
+      "issuer": "Udemy",
+      "year": "2021",
+      "credential_id": "UC-9f7bb75d-fe98-4689-8a82-59d8ad4cb1c9",
+      "url": "https://www.udemy.com/certificate/UC-9f7bb75d-fe98-4689-8a82-59d8ad4cb1c9/",
+      "badge_icon": "🔢",
+      "description": "Array slicing, broadcasting, linear algebra, vectorization, and mathematical data manipulation.",
+      "skills_validated": [
+        "skill-pandas-numpy",
+        "skill-python"
+      ]
+    },
+    {
+      "id": "cert-deeplearning-lifecycle",
+      "title": "Machine Learning Data Lifecycle in Production",
+      "issuer": "DeepLearning.AI",
+      "year": "2021",
+      "url": "https://www.coursera.org/account/accomplishments/verify/F3QWHY7MCWFA",
+      "badge_icon": "🔄",
+      "description": "Production data engineering for ML: data validation, feature stores, data drift detection, and schema evolution (TFX).",
+      "skills_validated": [
+        "skill-mlops",
+        "skill-etl",
+        "skill-sql",
+        "skill-bigdata-spark"
+      ]
+    },
+    {
+      "id": "cert-deeplearning-mlops",
+      "title": "Introduction to Machine Learning in Production (MLOps)",
+      "issuer": "DeepLearning.AI",
+      "year": "2021",
+      "url": "https://www.coursera.org/account/accomplishments/verify/YRM3BFC7K9ST",
+      "badge_icon": "⚙️",
+      "description": "Scoping ML projects, establishing baselines, deployment patterns, continuous model monitoring, and pipeline automation.",
+      "skills_validated": [
+        "skill-mlops",
+        "skill-cicd",
+        "skill-solution-arch",
+        "skill-cuda-hpc"
+      ]
+    },
+    {
+      "id": "cert-udemy-python-ds",
+      "title": "2021 Python for Data Science & Machine Learning from A-Z",
+      "issuer": "Udemy",
+      "year": "2021",
+      "credential_id": "UC-9fa30b62-1d69-4932-9b82-0e4aeea8bf20",
+      "url": "https://www.udemy.com/certificate/UC-9fa30b62-1d69-4932-9b82-0e4aeea8bf20/",
+      "badge_icon": "🐍",
+      "description": "Comprehensive pipeline from data wrangling to supervised and unsupervised machine learning models.",
+      "skills_validated": [
+        "skill-python",
+        "skill-ai-ml",
+        "skill-scikit-learn",
+        "skill-cluster-analysis"
+      ]
+    },
+    {
+      "id": "cert-cisco-ccna",
+      "title": "Cisco Certified Network Associate (CCNA)",
+      "issuer": "Cisco",
+      "year": "2015",
+      "badge_icon": "🌐",
+      "description": "Enterprise IP networking, switching, routing protocols, network security, and infrastructure administration.",
+      "skills_validated": [
+        "skill-networking",
+        "skill-linux-systems"
+      ]
+    },
+    {
+      "id": "cert-microsoft-mcitp",
+      "title": "Microsoft Certified IT Professional (MCITP)",
+      "issuer": "Microsoft",
+      "year": "2010",
+      "badge_icon": "💻",
+      "description": "Enterprise server architecture, Active Directory, network services, virtualization, and systems administration.",
+      "skills_validated": [
+        "skill-enterprise-systems",
+        "skill-linux-systems",
+        "skill-cpp-csharp"
+      ]
+    }
+  ]
+}

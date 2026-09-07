@@ -6,7 +6,7 @@ If you are an AI agent reading this file, you are assisting Mahmoud Sammour. Thi
 ## Core Architecture
 1. **The Knowledge Graph (`data/knowledge_graph.json`)**: This is the single source of truth for Mahmoud's 16+ years of experience in AI, Machine Learning, Digital Transformation, and his PhD in AI (UTeM). Read this file to understand his exact skills, managerial metrics, and project impact.
 2. **The CV Generator (`generate_cv.py`)**: A script designed to take a Job Description (JD) and query an LLM (Gemini) using the Knowledge Graph to output a perfectly tailored Markdown CV.
-3. **The Interactive Portfolio (`portfolio/`)**: A premium, F-shape CV and interactive timeline hosted on GitHub Pages. It features a dedicated **Insights & Articles** section for social posts and thought leadership.
+3. **The Interactive Portfolio (`portfolio/`)**: A premium, F-shape CV and interactive timeline hosted on GitHub Pages. It features a dedicated **Insights & Articles** section, an interactive 3-mode CV (`cv.html`), and the **Skills & Experience Navigator** (`ontology.html`) mapping 44 production skills to 8 enterprise roles and 21 verified industry credentials (AWS, Google, DeepLearning.AI, IBM, Udacity).
 4. **Agent Skills (`.agents/skills/`)**: Contains custom workflow instructions, such as `portfolio_post`, which dictates exactly how future AI agents should format and insert new social posts, hackathons, and achievements.
 
 ## Mahmoud's Profile Summary

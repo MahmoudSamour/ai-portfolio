@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmoud Sammour | Interactive Skills & Credentials Navigator</title>
+    <meta name="description" content="Explore Mahmoud Sammour's verified technical skills, enterprise experience, and 21 industry certifications from AWS, Google, DeepLearning.AI, IBM, and Udacity.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .navigator-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg-color);
+        }
+
+        /* Header */
+        .page-header {
+            padding-top: 5.5rem;
+            padding-bottom: 1.25rem;
+            text-align: center;
+        }
+
+        .page-header .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(0, 102, 204, 0.08);
+            color: var(--accent-primary);
+            padding: 0.35rem 1rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+            border: 1px solid rgba(0, 102, 204, 0.2);
+        }
+
+        .page-header h1 {
+            font-size: 2.75rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+            line-height: 1.2;
+        }
+
+        .page-header p {
+            max-width: 820px;
+            margin: 0 auto;
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            line-height: 1.55;
+        }
+
+        /* How it works guidance card */
+        .how-it-works-banner {
+            max-width: 1300px;
+            width: 95%;
+            margin: 1rem auto 1.25rem auto;
+            background: linear-gradient(135deg, rgba(0, 102, 204, 0.05), rgba(0, 180, 216, 0.08));
+            border: 1px solid rgba(0, 102, 204, 0.15);
+            border-radius: 14px;
+            padding: 0.85rem 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+        }
+
+        .guide-steps {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.86rem;
+            color: #1e293b;
+            font-weight: 500;
+        }
+
+        .guide-step {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .step-num {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: var(--accent-primary);
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Toolbar */
+        .toolbar-wrapper {
+            max-width: 1300px;
+            margin: 0 auto 1.25rem auto;
+            width: 95%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            padding: 0.75rem 1.25rem;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+        }
+
+        .search-box {
+            position: relative;
+            flex: 1;
+            min-width: 240px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 0.55rem 1rem 0.55rem 2.3rem;
+            border-radius: 9px;
+            border: 1px solid var(--glass-border);
+            background: #ffffff;
+            font-family: var(--font-body);
+            font-size: 0.88rem;
+            color: var(--text-main);
+            outline: none;
+            transition: all 0.2s ease;
+        }
+
+        .search-box input:focus {
+            border-color: var(--accent-primary);
+            box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.15);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 0.75rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .filter-tabs {
+            display: flex;
+            gap: 0.35rem;
+            flex-wrap: wrap;
+        }
+
+        .filter-tab {
+            padding: 0.45rem 0.85rem;
+            border-radius: 8px;
+            border: 1px solid var(--glass-border);
+            background: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .filter-tab:hover {
+            border-color: var(--accent-secondary);
+            color: var(--accent-primary);
+        }
+
+        .filter-tab.active {
+            background: var(--accent-primary);
+            color: #ffffff;
+            border-color: var(--accent-primary);
+            box-shadow: 0 2px 8px rgba(0, 102, 204, 0.25);
+        }
+
+        /* Interactive Canvas Visualizer */
+        .visual-map-container {
+            max-width: 1300px;
+            width: 95%;
+            margin: 0 auto 1.25rem auto;
+            height: 440px;
+            position: relative;
+            background: #ffffff;
+            border-radius: 18px;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.04);
+            overflow: hidden;
+        }
+
+        #navigatorCanvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+            cursor: grab;
+        }
+
+        #navigatorCanvas:active {
+            cursor: grabbing;
+        }
+
+        .map-legend {
+            position: absolute;
+            top: 0.85rem;
+            left: 0.85rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(8px);
+            padding: 0.65rem 0.9rem;
+            border-radius: 10px;
+            border: 1px solid var(--glass-border);
+            font-size: 0.78rem;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+            pointer-events: none;
+        }
+
+        .legend-row {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        .legend-circle {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        .legend-circle.skill { background: #00b4d8; }
+        .legend-circle.job { background: #6366f1; }
+        .legend-circle.cert { background: #f59e0b; }
+
+        .map-quickhint {
+            position: absolute;
+            bottom: 0.75rem;
+            right: 0.85rem;
+            background: rgba(255, 255, 255, 0.92);
+            padding: 0.35rem 0.75rem;
+            border-radius: 8px;
+            font-size: 0.74rem;
+            color: var(--text-muted);
+            border: 1px solid var(--glass-border);
+            pointer-events: none;
+        }
+
+        /* 3-Column Layout */
+        .content-grid {
+            max-width: 1300px;
+            width: 95%;
+            margin: 0 auto 3rem auto;
+            display: grid;
+            grid-template-columns: 330px 1fr 320px;
+            gap: 1.25rem;
+            align-items: start;
+        }
+
+        @media (max-width: 1100px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Column 1: Items List */
+        .panel-sidebar {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 1rem;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+            max-height: 800px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sidebar-title-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.45rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .sidebar-title-bar h3 {
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        .counter-badge {
+            background: #e2e8f0;
+            color: #334155;
+            padding: 0.15rem 0.5rem;
+            border-radius: 12px;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        .items-scroll {
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            padding-right: 0.2rem;
+        }
+
+        .item-card {
+            padding: 0.7rem 0.85rem;
+            background: #ffffff;
+            border: 1px solid var(--glass-border);
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .item-card:hover {
+            border-color: var(--accent-secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 3px 10px rgba(0, 180, 216, 0.12);
+        }
+
+        .item-card.active-selection {
+            border-color: var(--accent-primary);
+            background: #f0f7ff;
+            box-shadow: 0 3px 12px rgba(0, 102, 204, 0.15);
+        }
+
+        .card-tag {
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            margin-bottom: 0.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .card-tag.tag-skill { color: #0284c7; }
+        .card-tag.tag-job { color: #6366f1; }
+        .card-tag.tag-cert { color: #d97706; }
+
+        .item-card .card-heading {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--text-main);
+            margin-bottom: 0.2rem;
+            line-height: 1.3;
+        }
+
+        .item-card .card-sub {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Column 2: Detail Spotlight */
+        .panel-spotlight {
+            background: #ffffff;
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 1.75rem;
+            box-shadow: 0 6px 25px rgba(0, 0, 0, 0.04);
+            min-height: 520px;
+        }
+
+        .spotlight-tags {
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            margin-bottom: 0.75rem;
+            flex-wrap: wrap;
+        }
+
+        .spotlight-pill {
+            display: inline-block;
+            padding: 0.25rem 0.65rem;
+            border-radius: 20px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .spotlight-pill.skill { background: #e0f2fe; color: #0369a1; }
+        .spotlight-pill.job { background: #e0e7ff; color: #4338ca; }
+        .spotlight-pill.cert { background: #fef3c7; color: #b45309; }
+        .spotlight-pill.level { background: #f1f5f9; color: #475569; }
+
+        .spotlight-title {
+            font-size: 1.75rem;
+            font-weight: 800;
+            color: var(--text-main);
+            margin-bottom: 0.75rem;
+            line-height: 1.25;
+        }
+
+        .spotlight-desc {
+            font-size: 1rem;
+            color: #334155;
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            padding: 1rem 1.2rem;
+            background: #f8fafc;
+            border-left: 4px solid var(--accent-primary);
+            border-radius: 0 10px 10px 0;
+        }
+
+        .spotlight-section-heading {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-main);
+        }
+
+        .spotlight-cards-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .detail-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 11px;
+            padding: 0.9rem 1rem;
+            transition: all 0.2s ease;
+            cursor: pointer;
+        }
+
+        .detail-card:hover {
+            border-color: var(--accent-primary);
+            transform: translateX(3px);
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .detail-card-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.35rem;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+        }
+
+        .detail-card-head h4 {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+
+        .detail-card-head span {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .detail-card p {
+            font-size: 0.84rem;
+            color: #475569;
+            line-height: 1.45;
+        }
+
+        .verify-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            margin-top: 0.6rem;
+            padding: 0.35rem 0.75rem;
+            background: rgba(0, 102, 204, 0.08);
+            color: var(--accent-primary);
+            border-radius: 6px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            border: 1px solid rgba(0, 102, 204, 0.2);
+        }
+
+        .verify-btn:hover {
+            background: var(--accent-primary);
+            color: #ffffff;
+        }
+
+        /* Column 3: Live Verification Pathway */
+        .panel-pathway {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 16px;
+            padding: 1.15rem;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+        }
+
+        .pathway-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            padding-bottom: 0.45rem;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .quick-stats-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.4rem;
+            margin-bottom: 1.25rem;
+            text-align: center;
+        }
+
+        .quick-stat-card {
+            background: #ffffff;
+            padding: 0.65rem 0.35rem;
+            border-radius: 9px;
+            border: 1px solid var(--glass-border);
+        }
+
+        .quick-stat-card .val {
+            font-size: 1.25rem;
+            font-weight: 800;
+            color: var(--accent-primary);
+            display: block;
+        }
+
+        .quick-stat-card .lbl {
+            font-size: 0.68rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            text-transform: uppercase;
+        }
+
+        .pathway-flow-card {
+            background: #ffffff;
+            border-radius: 11px;
+            padding: 0.9rem;
+            border: 1px solid var(--glass-border);
+            margin-bottom: 1.25rem;
+        }
+
+        .flow-step-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.5rem 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 0.82rem;
+        }
+
+        .flow-step-item:last-child {
+            border-bottom: none;
+        }
+
+        .flow-label-badge {
+            padding: 0.2rem 0.55rem;
+            border-radius: 6px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .flow-arrow {
+            color: var(--accent-secondary);
+            font-weight: 800;
+            font-size: 0.85rem;
+        }
+
+        .flow-text {
+            color: #1e293b;
+            font-weight: 600;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .download-box {
+            background: linear-gradient(135deg, rgba(0, 102, 204, 0.06), rgba(0, 180, 216, 0.1));
+            border: 1px solid rgba(0, 102, 204, 0.18);
+            border-radius: 11px;
+            padding: 0.95rem;
+            text-align: center;
+        }
+
+        .download-box h4 {
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+            color: var(--accent-primary);
+        }
+
+        .download-box p {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .download-btn {
+            display: inline-block;
+            width: 100%;
+            padding: 0.5rem;
+            background: var(--accent-primary);
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.8rem;
+            border-radius: 7px;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .download-btn:hover {
+            background: #0052a3;
+        }
+    </style>
+</head>
+<body class="navigator-page">
+    <div class="bg-gradient"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="nav-content">
+            <div class="logo">MS<span>.AI</span> <span style="font-size: 0.75rem; font-weight: 600; color: var(--accent-secondary); margin-left: 0.5rem; text-transform: uppercase; letter-spacing: 0.5px;">Skills & Credentials Map</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Portfolio</a></li>
+                <li><a href="cv.html">Interactive CV</a></li>
+                <li><a href="index.html#projects">Featured Projects</a></li>
+                <li><a href="index.html#chronicle">Career Chronicle</a></li>
+                <li><a href="index.html#skills">Arsenal</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header">
+        <span class="badge">🎯 Evidence-Backed Skills Matrix</span>
+        <h1>Skills & Experience Navigator</h1>
+        <p>Explore how Mahmoud Sammour's <strong>44 technical skills</strong> are directly demonstrated across <strong>8 enterprise roles</strong> and backed by <strong>21 verified industry certifications</strong> from AWS, Google, DeepLearning.AI, IBM, and Udacity.</p>
+    </header>
+
+    <!-- Human-Friendly How-It-Works Guide -->
+    <div class="how-it-works-banner">
+        <div class="guide-steps">
+            <div class="guide-step">
+                <span class="step-num">1</span>
+                <span>Click any <strong>Skill</strong> to see where it was used & which certificate validates it</span>
+            </div>
+            <div class="guide-step">
+                <span class="step-num">2</span>
+                <span>Click any <strong>Certificate</strong> to see what competencies it tests</span>
+            </div>
+            <div class="guide-step">
+                <span class="step-num">3</span>
+                <span>Click any <strong>Company / Role</strong> to view all skills applied there</span>
+            </div>
+        </div>
+        <button class="filter-tab" id="btnResetAll" style="font-size: 0.78rem; padding: 0.35rem 0.75rem;">Reset View</button>
+    </div>
+
+    <!-- Toolbar -->
+    <section class="toolbar-wrapper">
+        <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="navigatorSearch" placeholder="Search any skill, tool, company, or certification (e.g. LangChain, AWS, RTA, DeepLearning.AI)...">
+        </div>
+        <div class="filter-tabs">
+            <button class="filter-tab active" data-filter="all">All (73 items)</button>
+            <button class="filter-tab" data-filter="skills">🧠 Skills (44)</button>
+            <button class="filter-tab" data-filter="certs">📜 Certifications (21)</button>
+            <button class="filter-tab" data-filter="jobs">💼 Enterprise Roles (8)</button>
+        </div>
+    </section>
+
+    <!-- Interactive Visual Map Canvas -->
+    <section class="visual-map-container">
+        <canvas id="navigatorCanvas"></canvas>
+        <div class="map-legend">
+            <div class="legend-row"><div class="legend-circle skill"></div> <span>Technical Skill (44)</span></div>
+            <div class="legend-row"><div class="legend-circle cert"></div> <span>Verified Certification (21)</span></div>
+            <div class="legend-row"><div class="legend-circle job"></div> <span>Enterprise Role (8)</span></div>
+        </div>
+        <div class="map-quickhint">💡 Interactive: Drag bubbles to explore connections • Click any item to focus</div>
+    </section>
+
+    <!-- 3-Column Content Grid -->
+    <main class="content-grid">
+        <!-- Column 1: Items List -->
+        <aside class="panel-sidebar">
+            <div class="sidebar-title-bar">
+                <h3 id="listHeading">Skills & Credentials</h3>
+                <span class="counter-badge" id="visibleItemCount">73</span>
+            </div>
+            <div class="items-scroll" id="itemsContainer">
+                <!-- Dynamically populated -->
+            </div>
+        </aside>
+
+        <!-- Column 2: Deep Spotlight Detail -->
+        <article class="panel-spotlight" id="spotlightContainer">
+            <!-- Dynamically populated -->
+        </article>
+
+        <!-- Column 3: Live Verification Pathway -->
+        <aside class="panel-pathway">
+            <h3 class="pathway-title">Proof & Impact Summary</h3>
+            <div class="quick-stats-row">
+                <div class="quick-stat-card">
+                    <span class="val">44</span>
+                    <span class="lbl">Skills</span>
+                </div>
+                <div class="quick-stat-card">
+                    <span class="val">21</span>
+                    <span class="lbl">Certs</span>
+                </div>
+                <div class="quick-stat-card">
+                    <span class="val">8</span>
+                    <span class="lbl">Roles</span>
+                </div>
+            </div>
+
+            <div class="pathway-flow-card">
+                <h4 style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted); margin-bottom: 0.5rem; text-transform: uppercase;">Connection Pathway</h4>
+                <div id="pathwayFlowContent">
+                    <!-- Populated dynamically -->
+                </div>
+            </div>
+
+            <div class="download-box">
+                <h4>Structured Career Data</h4>
+                <p>Download the complete structured JSON career graph with verified credentials.</p>
+                <button class="download-btn" id="btnExportJSON">Download JSON Career Graph</button>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Interactive Script -->
+    <script>
+        let KG = null;
+        let activeEntityId = "skill-agentic-llm";
+        let currentFilter = "all";
+        let searchKeyword = "";
+
+        // Canvas Force Graph State
+        const canvas = document.getElementById("navigatorCanvas");
+        const ctx = canvas.getContext("2d");
+        let nodes = [];
+        let links = [];
+        let draggedNode = null;
+        let hoveredNode = null;
+
+        async function init() {
+            try {
+                const res = await fetch("knowledge_graph.json");
+                KG = await res.json();
+            } catch (e) {
+                console.error("Could not load knowledge_graph.json:", e);
+            }
+
+            setupCanvas();
+            buildGraph();
+            renderList();
+            renderSpotlight(activeEntityId);
+            renderPathway();
+            bindEvents();
+            requestAnimationFrame(graphAnimationLoop);
+        }
+
+        function setupCanvas() {
+            function resize() {
+                const rect = canvas.getBoundingClientRect();
+                canvas.width = rect.width * window.devicePixelRatio;
+                canvas.height = rect.height * window.devicePixelRatio;
+                ctx.scale(window.devicePixelRatio, window.devicePixelRatio);
+            }
+            window.addEventListener("resize", resize);
+            resize();
+        }
+
+        function buildGraph() {
+            if (!KG) return;
+            nodes = [];
+            links = [];
+
+            const width = canvas.width / window.devicePixelRatio;
+            const height = canvas.height / window.devicePixelRatio;
+
+            // Skills nodes
+            KG.skills.forEach((s, i) => {
+                const angle = (i / KG.skills.length) * Math.PI * 2;
+                nodes.push({
+                    id: s.id,
+                    type: "skill",
+                    name: s.name,
+                    category: s.category,
+                    proficiency: s.proficiency,
+                    x: width / 2 + Math.cos(angle) * (width * 0.28) + (Math.random() - 0.5) * 30,
+                    y: height / 2 + Math.sin(angle) * (height * 0.32) + (Math.random() - 0.5) * 30,
+                    vx: 0, vy: 0,
+                    radius: 8,
+                    color: "#00b4d8"
+                });
+            });
+
+            // Jobs nodes
+            KG.experience.forEach((j, i) => {
+                const angle = (i / KG.experience.length) * Math.PI * 2;
+                nodes.push({
+                    id: j.id,
+                    type: "job",
+                    name: `${j.company}`,
+                    company: j.company,
+                    title: j.title,
+                    x: width / 2 + Math.cos(angle) * (width * 0.42),
+                    y: height / 2 + Math.sin(angle) * (height * 0.42),
+                    vx: 0, vy: 0,
+                    radius: 12,
+                    color: "#6366f1"
+                });
+
+                // Link to skills
+                (j.skills_applied || []).forEach(sId => {
+                    links.push({ source: j.id, target: sId, type: "job-skill" });
+                });
+            });
+
+            // Certs nodes
+            (KG.certificates || []).forEach((c, i) => {
+                const angle = (i / KG.certificates.length) * Math.PI * 2 + 0.3;
+                nodes.push({
+                    id: c.id,
+                    type: "cert",
+                    name: c.title,
+                    issuer: c.issuer,
+                    x: width / 2 + Math.cos(angle) * (width * 0.16) + (Math.random() - 0.5) * 20,
+                    y: height / 2 + Math.sin(angle) * (height * 0.16) + (Math.random() - 0.5) * 20,
+                    vx: 0, vy: 0,
+                    radius: 9,
+                    color: "#f59e0b"
+                });
+
+                // Link to skills
+                (c.skills_validated || []).forEach(sId => {
+                    links.push({ source: c.id, target: sId, type: "cert-skill" });
+                });
+            });
+        }
+
+        function graphAnimationLoop() {
+            const width = canvas.width / window.devicePixelRatio;
+            const height = canvas.height / window.devicePixelRatio;
+
+            // Center gravity
+            nodes.forEach(n => {
+                if (n === draggedNode) return;
+                const dx = width / 2 - n.x;
+                const dy = height / 2 - n.y;
+                n.vx += dx * 0.0008;
+                n.vy += dy * 0.0008;
+            });
+
+            // Repulsion
+            for (let i = 0; i < nodes.length; i++) {
+                for (let j = i + 1; j < nodes.length; j++) {
+                    const n1 = nodes[i];
+                    const n2 = nodes[j];
+                    const dx = n2.x - n1.x;
+                    const dy = n2.y - n1.y;
+                    const dist = Math.hypot(dx, dy) || 1;
+                    const minDist = (n1.radius + n2.radius) * 3.2;
+                    if (dist < minDist) {
+                        const force = (minDist - dist) / dist * 0.07;
+                        if (n1 !== draggedNode) { n1.vx -= dx * force; n1.vy -= dy * force; }
+                        if (n2 !== draggedNode) { n2.vx += dx * force; n2.vy += dy * force; }
+                    }
+                }
+            }
+
+            // Spring Links
+            links.forEach(l => {
+                const s = nodes.find(n => n.id === l.source);
+                const t = nodes.find(n => n.id === l.target);
+                if (!s || !t) return;
+                const dx = t.x - s.x;
+                const dy = t.y - s.y;
+                const dist = Math.hypot(dx, dy) || 1;
+                const targetDist = 80;
+                const force = (dist - targetDist) * 0.0018;
+                if (s !== draggedNode) { s.vx += (dx / dist) * force; s.vy += (dy / dist) * force; }
+                if (t !== draggedNode) { t.vx -= (dx / dist) * force; t.vy -= (dy / dist) * force; }
+            });
+
+            // Update positions
+            nodes.forEach(n => {
+                if (n === draggedNode) return;
+                n.vx *= 0.88;
+                n.vy *= 0.88;
+                n.x += n.vx;
+                n.y += n.vy;
+
+                n.x = Math.max(n.radius + 8, Math.min(width - n.radius - 8, n.x));
+                n.y = Math.max(n.radius + 8, Math.min(height - n.radius - 8, n.y));
+            });
+
+            drawVisuals();
+            requestAnimationFrame(graphAnimationLoop);
+        }
+
+        function drawVisuals() {
+            const width = canvas.width / window.devicePixelRatio;
+            const height = canvas.height / window.devicePixelRatio;
+            ctx.clearRect(0, 0, width, height);
+
+            // Draw connecting lines
+            links.forEach(l => {
+                const s = nodes.find(n => n.id === l.source);
+                const t = nodes.find(n => n.id === l.target);
+                if (!s || !t) return;
+
+                const isConnected = (s.id === activeEntityId || t.id === activeEntityId);
+
+                ctx.beginPath();
+                ctx.moveTo(s.x, s.y);
+                ctx.lineTo(t.x, t.y);
+
+                if (isConnected) {
+                    ctx.strokeStyle = l.type === 'cert-skill' ? '#f59e0b' : '#0066cc';
+                    ctx.lineWidth = 2.4;
+                } else {
+                    ctx.strokeStyle = 'rgba(203, 213, 225, 0.35)';
+                    ctx.lineWidth = 0.8;
+                }
+                ctx.stroke();
+            });
+
+            // Draw node bubbles
+            nodes.forEach(n => {
+                const isSelected = (n.id === activeEntityId);
+                const isHovered = (n === hoveredNode);
+
+                if (isSelected) {
+                    ctx.beginPath();
+                    ctx.arc(n.x, n.y, n.radius + 7, 0, Math.PI * 2);
+                    ctx.fillStyle = n.type === 'cert' ? 'rgba(245, 158, 11, 0.25)' : 'rgba(0, 102, 204, 0.25)';
+                    ctx.fill();
+                }
+
+                ctx.beginPath();
+                ctx.arc(n.x, n.y, isSelected || isHovered ? n.radius + 2.5 : n.radius, 0, Math.PI * 2);
+                ctx.fillStyle = n.color;
+                ctx.fill();
+                ctx.lineWidth = isSelected ? 2.5 : 1.2;
+                ctx.strokeStyle = '#ffffff';
+                ctx.stroke();
+
+                if (isSelected || isHovered || n.type === 'job') {
+                    ctx.font = isSelected ? '600 11.5px Inter' : '500 10.5px Inter';
+                    ctx.fillStyle = '#0f172a';
+                    ctx.textAlign = 'center';
+                    const label = n.name.length > 24 ? n.name.substring(0, 22) + '…' : n.name;
+                    ctx.fillText(label, n.x, n.y - n.radius - 4);
+                }
+            });
+        }
+
+        // List rendering
+        function renderList() {
+            if (!KG) return;
+            const container = document.getElementById("itemsContainer");
+            container.innerHTML = "";
+
+            let items = [];
+
+            if (currentFilter === "all" || currentFilter === "skills") {
+                KG.skills.forEach(s => items.push({ ...s, itemType: "skill" }));
+            }
+            if (currentFilter === "all" || currentFilter === "certs") {
+                (KG.certificates || []).forEach(c => items.push({ ...c, itemType: "cert" }));
+            }
+            if (currentFilter === "all" || currentFilter === "jobs") {
+                KG.experience.forEach(j => items.push({ ...j, itemType: "job" }));
+            }
+
+            if (searchKeyword.trim()) {
+                const q = searchKeyword.toLowerCase();
+                items = items.filter(item => {
+                    const text = (item.name || item.title || "") + " " + (item.issuer || item.company || "") + " " + (item.category || "") + " " + (item.description || "");
+                    return text.toLowerCase().includes(q);
+                });
+            }
+
+            document.getElementById("visibleItemCount").innerText = items.length;
+
+            items.forEach(item => {
+                const div = document.createElement("div");
+                div.className = `item-card ${item.id === activeEntityId ? "active-selection" : ""}`;
+                div.onclick = () => selectItem(item.id);
+
+                let tagHtml = "";
+                let title = "";
+                let meta = "";
+
+                if (item.itemType === "skill") {
+                    tagHtml = `<div class="card-tag tag-skill">🧠 Skill • ${item.category}</div>`;
+                    title = item.name;
+                    meta = `<span>Proficiency: ${item.proficiency || "Expert"}</span><span>${(item.demonstrated_in_jobs || []).length} Roles</span>`;
+                } else if (item.itemType === "cert") {
+                    tagHtml = `<div class="card-tag tag-cert">📜 Certificate • ${item.issuer}</div>`;
+                    title = `${item.badge_icon || "📜"} ${item.title}`;
+                    meta = `<span>${item.year}</span><span>${(item.skills_validated || []).length} Verified Skills</span>`;
+                } else if (item.itemType === "job") {
+                    tagHtml = `<div class="card-tag tag-job">💼 Role • ${item.location}</div>`;
+                    title = `${item.title} @ ${item.company}`;
+                    meta = `<span>${item.start_date} — ${item.end_date}</span><span>${(item.skills_applied || []).length} Skills Used</span>`;
+                }
+
+                div.innerHTML = `
+                    ${tagHtml}
+                    <div class="card-heading">${title}</div>
+                    <div class="card-sub">${meta}</div>
+                `;
+                container.appendChild(div);
+            });
+        }
+
+        // Spotlight view rendering
+        function renderSpotlight(id) {
+            if (!KG) return;
+            const container = document.getElementById("spotlightContainer");
+
+            const skill = KG.skills.find(s => s.id === id);
+            const cert = (KG.certificates || []).find(c => c.id === id);
+            const job = KG.experience.find(j => j.id === id);
+
+            if (skill) {
+                const linkedJobs = KG.experience.filter(j => (skill.demonstrated_in_jobs || []).includes(j.id) || (j.skills_applied || []).includes(skill.id));
+                const linkedCerts = (KG.certificates || []).filter(c => (skill.validated_by_certs || []).includes(c.id) || (c.skills_validated || []).includes(skill.id));
+
+                container.innerHTML = `
+                    <div class="spotlight-tags">
+                        <span class="spotlight-pill skill">🧠 Technical Skill</span>
+                        <span class="spotlight-pill level">${skill.category}</span>
+                        <span class="spotlight-pill level" style="background:#f0fdf4; color:#166534;">Proficiency: ${skill.proficiency || "Expert"}</span>
+                    </div>
+                    <h2 class="spotlight-title">${skill.name}</h2>
+                    <div class="spotlight-desc">${skill.description}</div>
+
+                    <div class="spotlight-section-heading">💼 Where Mahmoud Applied This in Production (${linkedJobs.length} Roles)</div>
+                    <div class="spotlight-cards-grid">
+                        ${linkedJobs.map(j => `
+                            <div class="detail-card" onclick="selectItem('${j.id}')">
+                                <div class="detail-card-head">
+                                    <h4>${j.title} — ${j.company}</h4>
+                                    <span>${j.start_date} — ${j.end_date}</span>
+                                </div>
+                                <p>${j.highlights[0]}</p>
+                            </div>
+                        `).join("")}
+                    </div>
+
+                    <div class="spotlight-section-heading">📜 Official Certifications Validating This Skill (${linkedCerts.length})</div>
+                    <div class="spotlight-cards-grid">
+                        ${linkedCerts.map(c => `
+                            <div class="detail-card" onclick="selectItem('${c.id}')">
+                                <div class="detail-card-head">
+                                    <h4>${c.badge_icon || "📜"} ${c.title}</h4>
+                                    <span>${c.issuer} (${c.year})</span>
+                                </div>
+                                <p>${c.description}</p>
+                                ${c.url ? `<a href="${c.url}" target="_blank" class="verify-btn" onclick="event.stopPropagation()">Verify Credential ↗</a>` : ""}
+                            </div>
+                        `).join("")}
+                    </div>
+                `;
+            } else if (cert) {
+                const validatedSkills = KG.skills.filter(s => (cert.skills_validated || []).includes(s.id) || (s.validated_by_certs || []).includes(cert.id));
+
+                container.innerHTML = `
+                    <div class="spotlight-tags">
+                        <span class="spotlight-pill cert">📜 Industry Credential</span>
+                        <span class="spotlight-pill level">${cert.issuer}</span>
+                        <span class="spotlight-pill level">Issued: ${cert.year}</span>
+                        ${cert.credential_id ? `<span class="spotlight-pill level" style="font-family:monospace;">ID: ${cert.credential_id}</span>` : ""}
+                    </div>
+                    <h2 class="spotlight-title">${cert.badge_icon || "📜"} ${cert.title}</h2>
+                    <div class="spotlight-desc">${cert.description}</div>
+
+                    ${cert.url ? `
+                        <div style="margin-bottom: 1.5rem;">
+                            <a href="${cert.url}" target="_blank" class="verify-btn" style="font-size: 0.85rem; padding: 0.5rem 1rem;">
+                                🔗 Open Official Credential on ${cert.issuer} ↗
+                            </a>
+                        </div>
+                    ` : ""}
+
+                    <div class="spotlight-section-heading">🧠 Competencies Certified by this Credential (${validatedSkills.length})</div>
+                    <div class="spotlight-cards-grid">
+                        ${validatedSkills.map(s => `
+                            <div class="detail-card" onclick="selectItem('${s.id}')">
+                                <div class="detail-card-head">
+                                    <h4>${s.name}</h4>
+                                    <span class="spotlight-pill skill" style="font-size: 0.7rem;">${s.proficiency || "Expert"}</span>
+                                </div>
+                                <p>${s.description}</p>
+                            </div>
+                        `).join("")}
+                    </div>
+                `;
+            } else if (job) {
+                const linkedSkills = KG.skills.filter(s => (job.skills_applied || []).includes(s.id) || (s.demonstrated_in_jobs || []).includes(job.id));
+
+                container.innerHTML = `
+                    <div class="spotlight-tags">
+                        <span class="spotlight-pill job">💼 Enterprise Experience</span>
+                        <span class="spotlight-pill level">${job.location}</span>
+                        <span class="spotlight-pill level">${job.start_date} — ${job.end_date}</span>
+                    </div>
+                    <h2 class="spotlight-title">${job.title}</h2>
+                    <h3 style="font-size: 1.25rem; color: var(--accent-primary); margin-bottom: 1rem;">${job.company}</h3>
+                    
+                    <div class="spotlight-section-heading">🚀 Enterprise Impact & Deliverables</div>
+                    <ul style="margin-left: 1.25rem; margin-bottom: 1.5rem; color: #334155; line-height: 1.6;">
+                        ${job.highlights.map(h => `<li style="margin-bottom: 0.5rem;">${h}</li>`).join("")}
+                    </ul>
+
+                    <div class="spotlight-section-heading">🧠 Core Competencies Applied at ${job.company} (${linkedSkills.length})</div>
+                    <div class="spotlight-cards-grid">
+                        ${linkedSkills.map(s => `
+                            <div class="detail-card" onclick="selectItem('${s.id}')">
+                                <div class="detail-card-head">
+                                    <h4>${s.name}</h4>
+                                    <span class="spotlight-pill skill" style="font-size:0.7rem;">${s.proficiency || "Expert"}</span>
+                                </div>
+                                <p>${s.description}</p>
+                            </div>
+                        `).join("")}
+                    </div>
+                `;
+            }
+        }
+
+        // Live Pathway rendering
+        function renderPathway() {
+            if (!KG) return;
+            const container = document.getElementById("pathwayFlowContent");
+            const skill = KG.skills.find(s => s.id === activeEntityId);
+            const cert = (KG.certificates || []).find(c => c.id === activeEntityId);
+            const job = KG.experience.find(j => j.id === activeEntityId);
+
+            if (skill) {
+                const jobName = (skill.demonstrated_in_jobs && skill.demonstrated_in_jobs[0])
+                    ? (KG.experience.find(j => j.id === skill.demonstrated_in_jobs[0])?.company || "Enterprise Role")
+                    : "Enterprise Role";
+                const certName = (skill.validated_by_certs && skill.validated_by_certs[0])
+                    ? (KG.certificates.find(c => c.id === skill.validated_by_certs[0])?.title || "Industry Credential")
+                    : "Industry Credential";
+
+                container.innerHTML = `
+                    <div class="flow-step-item">
+                        <span class="flow-label-badge" style="background:#e0e7ff; color:#4338ca;">Production Role</span>
+                        <span class="flow-text">${jobName}</span>
+                    </div>
+                    <div class="flow-step-item" style="padding-left:1rem;">
+                        <span class="flow-arrow">↳ applied in practice</span>
+                    </div>
+                    <div class="flow-step-item">
+                        <span class="flow-label-badge" style="background:#e0f2fe; color:#0369a1;">Skill</span>
+                        <span class="flow-text">${skill.name}</span>
+                    </div>
+                    <div class="flow-step-item" style="padding-left:1rem;">
+                        <span class="flow-arrow">↲ certified by</span>
+                    </div>
+                    <div class="flow-step-item">
+                        <span class="flow-label-badge" style="background:#fef3c7; color:#b45309;">Credential</span>
+                        <span class="flow-text">${certName}</span>
+                    </div>
+                `;
+            } else if (cert) {
+                container.innerHTML = `
+                    <div class="flow-step-item">
+                        <span class="flow-label-badge" style="background:#fef3c7; color:#b45309;">Certification</span>
+                        <span class="flow-text">${cert.title}</span>
+                    </div>
+                    <div class="flow-step-item" style="padding-left:1rem;">
+                        <span class="flow-arrow">↳ official issuer</span>
+                    </div>
+                    <div class="flow-step-item">
+                        <span class="flow-label-badge" style="background:#e0f2fe; color:#0369a1;">Issuer</span>
+                        <span class="flow-text">${cert.issuer} (${cert.year})</span>
+                    </div>
+                `;
+            } else if (job) {
+                container.innerHTML = `
+                    <div class="flow-step-item">
+                        <span class="flow-label-badge" style="background:#e0e7ff; color:#4338ca;">Role</span>
+                        <span class="flow-text">${job.title}</span>
+                    </div>
+                    <div class="flow-step-item" style="padding-left:1rem;">
+                        <span class="flow-arrow">↳ enterprise</span>
+                    </div>
+                    <div class="flow-step-item">
+                        <span class="flow-label-badge" style="background:#f1f5f9; color:#334155;">Company</span>
+                        <span class="flow-text">${job.company} (${job.start_date}—${job.end_date})</span>
+                    </div>
+                `;
+            }
+        }
+
+        function selectItem(id) {
+            activeEntityId = id;
+            renderList();
+            renderSpotlight(id);
+            renderPathway();
+        }
+
+        function bindEvents() {
+            // Filters
+            document.querySelectorAll(".filter-tab[data-filter]").forEach(tab => {
+                tab.addEventListener("click", () => {
+                    document.querySelectorAll(".filter-tab[data-filter]").forEach(t => t.classList.remove("active"));
+                    tab.classList.add("active");
+                    currentFilter = tab.dataset.filter;
+                    renderList();
+                });
+            });
+
+            // Search
+            document.getElementById("navigatorSearch").addEventListener("input", (e) => {
+                searchKeyword = e.target.value;
+                renderList();
+            });
+
+            // Reset
+            document.getElementById("btnResetAll").addEventListener("click", () => {
+                activeEntityId = "skill-agentic-llm";
+                searchKeyword = "";
+                document.getElementById("navigatorSearch").value = "";
+                currentFilter = "all";
+                document.querySelectorAll(".filter-tab[data-filter]").forEach(t => t.classList.remove("active"));
+                document.querySelector(".filter-tab[data-filter='all']").classList.add("active");
+                renderList();
+                renderSpotlight(activeEntityId);
+                renderPathway();
+            });
+
+            // Download JSON
+            document.getElementById("btnExportJSON").addEventListener("click", () => {
+                const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(KG, null, 2));
+                const a = document.createElement('a');
+                a.setAttribute("href", dataStr);
+                a.setAttribute("download", "Mahmoud_Sammour_Career_Matrix.json");
+                document.body.appendChild(a);
+                a.click();
+                a.remove();
+            });
+
+            // Canvas interactions
+            canvas.addEventListener("mousedown", (e) => {
+                const rect = canvas.getBoundingClientRect();
+                const mouseX = e.clientX - rect.left;
+                const mouseY = e.clientY - rect.top;
+
+                const clicked = nodes.find(n => Math.hypot(n.x - mouseX, n.y - mouseY) < n.radius + 6);
+                if (clicked) {
+                    draggedNode = clicked;
+                    selectItem(clicked.id);
+                }
+            });
+
+            window.addEventListener("mousemove", (e) => {
+                const rect = canvas.getBoundingClientRect();
+                const mouseX = e.clientX - rect.left;
+                const mouseY = e.clientY - rect.top;
+
+                if (draggedNode) {
+                    draggedNode.x = mouseX;
+                    draggedNode.y = mouseY;
+                    draggedNode.vx = 0;
+                    draggedNode.vy = 0;
+                } else {
+                    hoveredNode = nodes.find(n => Math.hypot(n.x - mouseX, n.y - mouseY) < n.radius + 6) || null;
+                }
+            });
+
+            window.addEventListener("mouseup", () => {
+                draggedNode = null;
+            });
+        }
+
+        init();
+    </script>
+</body>
+</html>
