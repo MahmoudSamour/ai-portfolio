@@ -3,7 +3,7 @@
   "contact": {
     "email": "mahmoud.samour@gmail.com",
     "phone": "+201233382955",
-    "location": "Egypt, Cairo (Remote-ready)",
+    "location": "Cairo, Egypt",
     "linkedin": "https://www.linkedin.com/in/mahmoud-s-95359797/",
     "github": "https://github.com/MahmoudSamour"
   },
@@ -201,7 +201,7 @@
       "name": "Applied AI Research & PhD Innovation",
       "category": "Machine Learning & AI",
       "proficiency": "PhD Authority",
-      "description": "Doctoral research at UTeM: payload-agnostic hybrid GA-RF network security model achieving 99.84% accuracy and 53% faster training.",
+      "description": "Doctoral research at UTeM (Viva Passed Dec 2026): payload-agnostic hybrid GA-RF network security model achieving 99.84% Weighted F1, 0.9882 MCC, 99.96% Benign DR, 0.076% Benign FAR, 4.78 s train (-53.06%), 282 ns/packet latency (-32.2%), and 99.74% DoH-ablation F1 across 1,167,269 flows.",
       "demonstrated_in_jobs": [
         "job-sand-tech-2025",
         "job-rta-dubai-2019"
@@ -862,16 +862,22 @@
   ],
   "education": [
     {
-      "degree": "Doctor of Philosophy (PhD) in Artificial Intelligence",
+      "degree": "Doctor of Philosophy (Ph.D.) in Artificial Intelligence / Computer Science",
       "institution": "Universiti Teknikal Malaysia Melaka (UTeM)",
-      "year": "Expected 2026",
-      "details": "Dissertation: Enhanced Feature Engineering and Advanced Random Forest with Genetic Algorithm for DNS Tunneling Detection. Developed a payload-agnostic hybrid GA-RF model achieving 99.84% accuracy and a 53% decrease in training time. Optimized feature space to 10 features for high-performance enterprise network security."
+      "year": "Dec 2026 (Viva-Voce Passed)",
+      "details": "Dissertation: Enhanced Feature Engineering and Advanced Random Forest with Genetic Algorithm for DNS Tunneling Detection (FTMK). Developed a payload-agnostic hybrid GA-RF model achieving 99.84% Weighted F1, 0.9882 MCC, 99.96% Benign DR, 0.076% Benign FAR, 4.78 s training time (-53.06%), 282 ns/packet latency (-32.2%), and 99.74% DoH-ablation F1 across 1,167,269 flows (10/32 selected features)."
     },
     {
-      "degree": "Masters in Artificial Intelligence",
+      "degree": "Master of Science (M.Sc.) in Artificial Intelligence",
       "institution": "National University of Malaysia (UKM)",
-      "year": "",
-      "details": "Focused on advanced AI concepts, predictive modeling, and system architectures."
+      "year": "2017",
+      "details": "Thesis: Modified Dynamic Time Warping for Discovering Climate Change Patterns Using Hierarchical Clustering (Supervisor: Prof. Dr. Zulaiha Ali Othman)."
+    },
+    {
+      "degree": "Bachelor of Science (B.Sc.) in Information Technology",
+      "institution": "Islamic University of Gaza (IUG)",
+      "year": "2009",
+      "details": "2004–2009. UAE-attested degree & transcript."
     }
   ],
   "volunteering": [
@@ -893,12 +899,16 @@
     }
   ],
   "publications": [
-    "Spoken language identification based on enhanced self-adjusting extreme learning machine.",
-    "Agglomerative hierarchical clustering for ground-level ozone clustering in Putrajaya, Malaysia.",
-    "DNS tunnelling: a review of features & Comparative Analysis.",
-    "KLANG VALLEY rainfall forecasting model using time series data mining.",
-    "Data dissemination-based clustering techniques for VANETs.",
-    "Modified Dynamic Time Warping for Hierarchical Clustering."
+    "Advanced DNS tunneling detection: a hybrid reinforcement learning and metaheuristic approach (Frontiers in Computer Science, 7:1728980, 2026)",
+    "Machine Learning-Based Proactive Fault Monitoring and Prediction in GPON Networks (Modern Applied Science, 19(2), 2025)",
+    "An agglomerative hierarchical clustering with association rules for discovering climate change patterns (International Journal of Advanced Computer Science and Applications (IJACSA), 10(3), 2019)",
+    "Modified dynamic time warping for hierarchical clustering (International Journal on Advanced Science, Engineering and Information Technology (IJASEIT), 9(5), 2019)",
+    "Spoken language identification based on the enhanced self-adjusting extreme learning machine approach (PLoS ONE, 13(4), e0194770, 2018)",
+    "DNS tunneling: A review on features (International Journal of Engineering & Technology, 7(3.20), 1-5, 2018)",
+    "Data dissemination based clustering techniques for VANETs: A review (Journal of Advanced Research in Dynamical and Control Systems, 10(4), 596-604, 2018)",
+    "Comparative analysis for detecting DNS tunneling using machine learning techniques (International Journal of Applied Engineering Research, 12(22), 12762-12766, 2017)",
+    "An agglomerative hierarchical clustering with various distance measurements for ground level ozone clustering in Putrajaya, Malaysia (International Journal on Advanced Science, Engineering and Information Technology (IJASEIT), 6(6), 2016)",
+    "Klang valley rainfall forecasting model using time series data mining technique (Journal of Theoretical and Applied Information Technology (JATIT), 92, 372-379, 2016)"
   ],
   "articles": [
     {
@@ -1211,6 +1221,133 @@
         "skill-linux-systems",
         "skill-cpp-csharp"
       ]
+    }
+  ],
+  "academic_profile": {
+    "phd_status": "Viva-Voce Passed (2026-12-10, Minor Corrections)",
+    "orcid": "0000-0002-6860-2804",
+    "scopus_author_id": "57191836933",
+    "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=57191836933",
+    "researcher_id": "T-8716-2017",
+    "google_scholar_url": "https://scholar.google.com/citations?user=tsCuRKAAAAAJ&hl=en",
+    "ad_scientific_index_url": "https://adscientificindex.com/scientist/mahmoud-sammour/4752195",
+    "metrics_verified_date": "2026-12-17",
+    "google_scholar": {
+      "citations": 156,
+      "citations_5y": 111,
+      "h_index": 7,
+      "h_index_5y": 6,
+      "i10_index": 4,
+      "i10_index_5y": 4
+    },
+    "scopus": {
+      "documents": 8,
+      "citations": 100,
+      "citing_documents": 99,
+      "h_index": 6,
+      "co_authors": 17
+    }
+  },
+  "publications_detailed": [
+    {
+      "year": 2026,
+      "title": "Advanced DNS tunneling detection: a hybrid reinforcement learning and metaheuristic approach",
+      "authors": "M. Sammour, M. F. I. Othman, A. Hassan, O. Bhais, M. S. Talib",
+      "venue": "Frontiers in Computer Science, 7:1728980",
+      "doi": "10.3389/fcomp.2025.1728980",
+      "url": "https://doi.org/10.3389/fcomp.2025.1728980",
+      "scholar_citations": 4,
+      "scopus_indexed": true
+    },
+    {
+      "year": 2025,
+      "title": "Machine Learning-Based Proactive Fault Monitoring and Prediction in GPON Networks",
+      "authors": "O. A. A. Bhais, Z. I. M. Yusoh, M. F. I. Othman, M. Sammour, N. Bahaman, et al.",
+      "venue": "Modern Applied Science, 19(2)",
+      "doi": "",
+      "url": "",
+      "scholar_citations": 1,
+      "scopus_indexed": false
+    },
+    {
+      "year": 2019,
+      "title": "An agglomerative hierarchical clustering with association rules for discovering climate change patterns",
+      "authors": "M. Sammour, Z. A. Othman, Z. Muda, R. Ibrahim",
+      "venue": "International Journal of Advanced Computer Science and Applications (IJACSA), 10(3)",
+      "doi": "10.14569/IJACSA.2019.0100330",
+      "url": "https://doi.org/10.14569/IJACSA.2019.0100330",
+      "scholar_citations": 8,
+      "scopus_indexed": true
+    },
+    {
+      "year": 2019,
+      "title": "Modified dynamic time warping for hierarchical clustering",
+      "authors": "M. Sammour, Z. A. Othman, A. M. M. Rus, R. Mohamed",
+      "venue": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT), 9(5)",
+      "doi": "10.18517/ijaseit.9.5.7079",
+      "url": "https://doi.org/10.18517/ijaseit.9.5.7079",
+      "scholar_citations": 7,
+      "scopus_indexed": true
+    },
+    {
+      "year": 2018,
+      "title": "Spoken language identification based on the enhanced self-adjusting extreme learning machine approach",
+      "authors": "M. A. A. Albadr, S. Tiun, F. T. Al-Dhief, M. A. M. Sammour",
+      "venue": "PLoS ONE, 13(4), e0194770",
+      "doi": "10.1371/journal.pone.0194770",
+      "url": "https://doi.org/10.1371/journal.pone.0194770",
+      "scholar_citations": 55,
+      "scopus_indexed": true
+    },
+    {
+      "year": 2018,
+      "title": "DNS tunneling: A review on features",
+      "authors": "M. Sammour, B. Hussin, M. F. I. Othman, M. Doheir, B. AlShaikhdeeb, M. S. Talib",
+      "venue": "International Journal of Engineering & Technology, 7(3.20), 1-5",
+      "doi": "",
+      "url": "",
+      "scholar_citations": 29,
+      "scopus_indexed": false
+    },
+    {
+      "year": 2018,
+      "title": "Data dissemination based clustering techniques for VANETs: A review",
+      "authors": "M. S. Talib, A. Hassan, B. Hussin, Z. S. Talib, Z. S. Rasoul, M. Sammour",
+      "venue": "Journal of Advanced Research in Dynamical and Control Systems, 10(4), 596-604",
+      "doi": "",
+      "url": "",
+      "scholar_citations": 8,
+      "scopus_indexed": true
+    },
+    {
+      "year": 2017,
+      "title": "Comparative analysis for detecting DNS tunneling using machine learning techniques",
+      "authors": "M. Sammour, B. Hussin, M. F. I. Othman",
+      "venue": "International Journal of Applied Engineering Research, 12(22), 12762-12766",
+      "doi": "",
+      "url": "",
+      "scholar_citations": 15,
+      "scopus_indexed": true
+    },
+    {
+      "year": 2016,
+      "title": "An agglomerative hierarchical clustering with various distance measurements for ground level ozone clustering in Putrajaya, Malaysia",
+      "authors": "M. Sammour, Z. Othman",
+      "venue": "International Journal on Advanced Science, Engineering and Information Technology (IJASEIT), 6(6)",
+      "doi": "10.18517/ijaseit.6.6.1482",
+      "url": "https://doi.org/10.18517/ijaseit.6.6.1482",
+      "scholar_citations": 20,
+      "scopus_indexed": true
+    },
+    {
+      "year": 2016,
+      "title": "Klang valley rainfall forecasting model using time series data mining technique",
+      "authors": "Z. A. Othman, N. Ismail, A. R. Hamdan, M. A. Sammour",
+      "venue": "Journal of Theoretical and Applied Information Technology (JATIT), 92, 372-379",
+      "doi": "",
+      "url": "",
+      "scholar_citations": 9,
+      "scopus_indexed": true
     }
   ]
 }
