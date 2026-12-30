@@ -10,9 +10,8 @@ If you are an AI agent reading this file, you are assisting Mahmoud Sammour. Thi
 4. **Agent Skills (`.agents/skills/`)**: Contains custom workflow instructions, such as `portfolio_post`, which dictates exactly how future AI agents should format and insert new social posts, hackathons, and achievements.
 
 ## Mahmoud's Profile Summary
-- **Target Role**: Senior AI/ML Engineer / AI Manager / Executive Agentic Systems Lead.
-- **Target Salary**: $120k - $150k Remote.
-- **Location**: Cairo, Egypt (Remote-ready).
+- **Target Role**: Principal / Lead AI & Agentic Systems Engineer / AI Systems Architect (UAE).
+- **Location**: Dubai, UAE (`+971 54 121 9779`).
 - **Key Strengths**: LLM Orchestration (LangChain, CrewAI), RAG Architectures, Vector Databases, Deep Learning, MLOps, Cross-functional Leadership, AI Educational Transformation, Tech Ecosystem Mentorship, GenAI Applications.
 - **Academic Highlight**: PhD in AI focusing on DNS Tunneling Detection using a novel GA-RF model (99.84% accuracy, 53% faster training).
 

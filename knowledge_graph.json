@@ -1,13 +1,13 @@
 {
-  "name": "Mahmoud Sammour",
+  "name": "Dr. Mahmoud Sammour",
   "contact": {
     "email": "mahmoud.samour@gmail.com",
-    "phone": "+201233382955",
-    "location": "Cairo, Egypt",
+    "phone": "+971 54 121 9779",
+    "location": "Dubai, UAE",
     "linkedin": "https://www.linkedin.com/in/mahmoud-s-95359797/",
     "github": "https://github.com/MahmoudSamour"
   },
-  "summary": "Strategic AI Architect & Executive Technology Lead with over 16 years of experience in Data and Digital Transformation. Expert in designing and operationalizing production-grade AI systems, specifically focusing on LLM Orchestration, RAG architectures, and Agentic Systems. Proven track record in bridging the gap between high-level C-suite vision and scalable technical execution. Adept at managing large-scale teams (hired/managed 11 AI engineers), leading 40 DGX A100 GPU AI centers, and orchestrating large-scale, mission-critical AI research and development initiatives.",
+  "summary": "AI Systems Architect & Senior Data Scientist (PhD) based in Dubai, UAE with over 16 years of experience in Data and Digital Transformation. Expert in designing and operationalizing production-grade AI systems, specifically focusing on Multi-Agent Workflows, Enterprise Knowledge Graphs, LLM/RAG architectures, and Multi-Objective Optimization Digital Twins. Proven track record leading cross-functional AI engineering teams, managing a 40+ NVIDIA DGX A100 GPU AI center in Abu Dhabi (AVRIOC), and delivering public-sector AI systems at RTA Dubai.",
   "skills": [
     {
       "id": "skill-agentic-llm",
@@ -29,7 +29,7 @@
       "name": "Retrieval-Augmented Generation (RAG)",
       "category": "Generative AI & LLMs",
       "proficiency": "Architect",
-      "description": "Production semantic search pipelines, hybrid sparse/dense retrieval, adaptive chunking, rerankers, and vector DB indexing (Pinecone, pgvector, Milvus).",
+      "description": "Production semantic search pipelines, hybrid sparse/dense retrieval, adaptive chunking, rerankers, and vector DB indexing (pgvector, FAISS, Chroma).",
       "demonstrated_in_jobs": [
         "job-sand-tech-2025",
         "job-confidential-nlp-2024"
@@ -201,7 +201,7 @@
       "name": "Applied AI Research & PhD Innovation",
       "category": "Machine Learning & AI",
       "proficiency": "PhD Authority",
-      "description": "Doctoral research at UTeM (Viva Passed Dec 2026): payload-agnostic hybrid GA-RF network security model achieving 99.84% Weighted F1, 0.9882 MCC, 99.96% Benign DR, 0.076% Benign FAR, 4.78 s train (-53.06%), 282 ns/packet latency (-32.2%), and 99.74% DoH-ablation F1 across 1,167,269 flows.",
+      "description": "Doctoral research at UTeM (2026): payload-agnostic hybrid GA-RF network security model achieving 99.84% Weighted F1, 0.9882 MCC, 99.96% Benign DR, 0.076% Benign FAR, 4.78 s train (-53.06%), 282 ns/packet latency (-32.2%), and 99.74% encrypted DoH F1 across 1,167,269 flows.",
       "demonstrated_in_jobs": [
         "job-sand-tech-2025",
         "job-rta-dubai-2019"
@@ -789,7 +789,7 @@
       ],
       "highlights": [
         "Directed high-impact, enterprise-grade AI research and development initiatives, fine-tuning reinforcement learning and NLP models.",
-        "Directed a cross-functional agile team of 11 specialists (ML Engineers, Developers, MLOps).",
+        "Hired and led a cross-functional agile engineering team (ML Engineers, Developers, MLOps).",
         "Orchestrated large-scale AI training by managing a 40+ NVIDIA DGX A100 GPU AI Center.",
         "Engineered robust CI/CD pipelines utilizing Docker, Kubernetes, and GitLab."
       ]
@@ -864,8 +864,8 @@
     {
       "degree": "Doctor of Philosophy (Ph.D.) in Artificial Intelligence / Computer Science",
       "institution": "Universiti Teknikal Malaysia Melaka (UTeM)",
-      "year": "Dec 2026 (Viva-Voce Passed)",
-      "details": "Dissertation: Enhanced Feature Engineering and Advanced Random Forest with Genetic Algorithm for DNS Tunneling Detection (FTMK). Developed a payload-agnostic hybrid GA-RF model achieving 99.84% Weighted F1, 0.9882 MCC, 99.96% Benign DR, 0.076% Benign FAR, 4.78 s training time (-53.06%), 282 ns/packet latency (-32.2%), and 99.74% DoH-ablation F1 across 1,167,269 flows (10/32 selected features)."
+      "year": "2026",
+      "details": "Dissertation: Enhanced Feature Engineering and Advanced Random Forest with Genetic Algorithm for DNS Tunneling Detection (FTMK). Developed a payload-agnostic hybrid GA-RF model achieving 99.84% Weighted F1, 0.9882 MCC, 99.96% Benign DR, 0.076% Benign FAR, 4.78 s training time (-53.06%), 282 ns/packet latency (-32.2%), and 99.74% encrypted DoH F1 across 1,167,269 flows (10/32 selected features)."
     },
     {
       "degree": "Master of Science (M.Sc.) in Artificial Intelligence",
@@ -875,7 +875,7 @@
     },
     {
       "degree": "Bachelor of Science (B.Sc.) in Information Technology",
-      "institution": "Islamic University of Gaza (IUG)",
+      "institution": "IUGAZA",
       "year": "2009",
       "details": "2004–2009. UAE-attested degree & transcript."
     }
@@ -1224,7 +1224,7 @@
     }
   ],
   "academic_profile": {
-    "phd_status": "Viva-Voce Passed (2026-12-10, Minor Corrections)",
+    "phd_status": "Completed (2026)",
     "orcid": "0000-0002-6860-2804",
     "scopus_author_id": "57191836933",
     "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=57191836933",
